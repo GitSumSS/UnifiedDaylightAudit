@@ -1,0 +1,30 @@
+  18 scenes with a state within 0.06 of 0.38 in /home/claude/work/evalglare_dynamic
+  1/18 dynamic_o90_m1_cl0.15_t10.00_c0.00 (53 s; elapsed 53 s)
+  2/18 dynamic_o90_m1_cl0.15_t10.00_c0.25 (56 s; elapsed 109 s)
+  3/18 dynamic_o90_m1_cl0.15_t10.00_c0.50 (56 s; elapsed 165 s)
+  4/18 dynamic_o90_m1_cl0.15_t12.00_c0.00 (55 s; elapsed 220 s)
+  5/18 dynamic_o90_m1_cl0.15_t12.00_c0.25 (58 s; elapsed 278 s)
+  6/18 dynamic_o90_m7_cl0.80_t10.00_c0.25 (57 s; elapsed 336 s)
+  7/18 dynamic_o90_m7_cl0.80_t12.00_c0.00 (54 s; elapsed 390 s)
+  8/18 dynamic_o90_m7_cl0.80_t12.00_c0.25 (57 s; elapsed 446 s)
+  9/18 dynamic_o90_m7_cl0.80_t15.00_c0.00 (54 s; elapsed 501 s)
+  10/18 dynamic_o270_m1_cl0.15_t10.00_c0.00 (55 s; elapsed 555 s)
+  11/18 dynamic_o270_m1_cl0.15_t12.00_c0.00 (54 s; elapsed 610 s)
+  12/18 dynamic_o270_m1_cl0.15_t12.00_c0.25 (56 s; elapsed 666 s)
+  13/18 dynamic_o270_m1_cl0.15_t15.00_c0.25 (52 s; elapsed 718 s)
+  14/18 dynamic_o270_m7_cl0.80_t10.00_c0.00 (53 s; elapsed 771 s)
+  15/18 dynamic_o270_m7_cl0.80_t10.00_c0.25 (54 s; elapsed 825 s)
+  16/18 dynamic_o270_m7_cl0.80_t12.00_c0.00 (53 s; elapsed 878 s)
+  17/18 dynamic_o270_m7_cl0.80_t12.00_c0.25 (54 s; elapsed 933 s)
+  18/18 dynamic_o270_m7_cl0.80_t15.00_c0.25 (54 s; elapsed 986 s)
+{
+ "n": 72,
+ "both_exceed": 3,
+ "proxy_only": 0,
+ "evalglare_only": 4,
+ "neither": 65,
+ "agreement": 0.9444444444444444,
+ "cohen_kappa": 0.5752212389380531,
+ "sensitivity_proxy": 0.42857142857142855,
+ "specificity_proxy": 1.0
+}

@@ -1,0 +1,808 @@
+{
+  "n_specifications": 48,
+  "n_physical_environmental_scenarios_per_resolution": 24,
+  "n_behavior_replicates_per_specification": 5,
+  "behavior_seed_ids": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "n_controller_runs": 480,
+  "n_representative_dates_per_run": 2,
+  "time_step_h": 0.5,
+  "specification": {
+    "name": "Dynamic shading-control scenario and numerical-resolution grid",
+    "n_factors": 5,
+    "n_free": 5,
+    "n_undeclared": 5,
+    "grid_size": 48,
+    "undeclared_grid_size": 48,
+    "factors": [
+      {
+        "name": "orientation_deg",
+        "levels": [
+          "90",
+          "270"
+        ],
+        "n_levels": 2,
+        "declared": false,
+        "domain": "physical_scenario",
+        "justification": "East- and west-facing fa\u00e7ade scenarios within the declared office model."
+      },
+      {
+        "name": "desk_depth_m",
+        "levels": [
+          "2.5",
+          "6.5"
+        ],
+        "n_levels": 2,
+        "declared": false,
+        "domain": "physical_scenario",
+        "justification": "Near-window and deeper desk positions used as explicit geometry scenarios."
+      },
+      {
+        "name": "view_case",
+        "levels": [
+          "window-facing",
+          "back-wall-facing"
+        ],
+        "n_levels": 2,
+        "declared": false,
+        "domain": "view_scenario",
+        "justification": "Two explicit world-heading cases; heading is resolved relative to fa\u00e7ade orientation."
+      },
+      {
+        "name": "cloud_profile",
+        "levels": [
+          "seasonal",
+          "uniform_moderate",
+          "uniform_overcast"
+        ],
+        "n_levels": 3,
+        "declared": false,
+        "domain": "environment_scenario",
+        "justification": "Three declared cloud profiles: Jan/Jul seasonal contrast, or equal moderate/overcast fractions on both dates."
+      },
+      {
+        "name": "n_directions",
+        "levels": [
+          "128",
+          "256"
+        ],
+        "n_levels": 2,
+        "declared": false,
+        "domain": "numerical_method",
+        "justification": "Two directional quadrature resolutions; paired as a numerical-method sensitivity comparison."
+      }
+    ]
+  },
+  "controller_comparison_binary_secondary": {
+    "metric": "Seed-averaged mEDI difference: circadian-aware minus glare-or-solar",
+    "units": "lx melanopic EDI",
+    "decision": {
+      "type": "comparison",
+      "label": "Circadian-aware controller has strictly higher seed-averaged mean mEDI than glare-or-solar controller"
+    },
+    "mode": "full_factorial",
+    "n_specifications": 48,
+    "n_undeclared_factors": 5,
+    "envelope": {
+      "min": 0.0,
+      "p05": 0.0,
+      "median": 1.661916460194334,
+      "mean": 57.18514651653849,
+      "p95": 273.96785781400354,
+      "max": 493.91097555263445,
+      "spread": 493.91097555263445,
+      "ratio_max_min": null,
+      "crosses_zero": false,
+      "spread_pct_of_median": 29719.36239772724,
+      "n": 48
+    },
+    "pass_rate": 0.5,
+    "pairwise_disagreement": 0.5,
+    "comparison_outcomes": {
+      "A_wins": 24,
+      "B_wins": 0,
+      "ties": 24
+    },
+    "flip_rate": 0.5,
+    "decision_entropy_bits": 1.0,
+    "determinate": false,
+    "attribution_value": {
+      "desk_depth_m": 0.2524686635880653,
+      "view_case": 0.22305917138798817,
+      "orientation_deg": 0.024945676728293398,
+      "cloud_profile": 0.020099239712067004,
+      "n_directions": 0.0009063336385652961
+    },
+    "attribution_decision": {
+      "desk_depth_m": 1.0,
+      "orientation_deg": 0.0,
+      "view_case": 0.0,
+      "cloud_profile": 0.0,
+      "n_directions": 0.0
+    },
+    "decision_flip_by_factor": {
+      "desk_depth_m": 1.0,
+      "orientation_deg": 0.0,
+      "view_case": 0.0,
+      "cloud_profile": 0.0,
+      "n_directions": 0.0
+    },
+    "minimum_declaration_set": {
+      "set": [
+        "desk_depth_m"
+      ],
+      "residual_flip_rate": 0.0,
+      "search": "exhaustive",
+      "baseline_flip_rate": 0.5,
+      "tolerance": 0.01,
+      "max_cell_residual": 0.0,
+      "mixed_cells": 0,
+      "n_cells": 2
+    },
+    "profile": {
+      "top_factor": "desk_depth_m",
+      "top_factor_share": 0.48413957687573944,
+      "herfindahl": 0.4211323233896088,
+      "shape": "mixed",
+      "declarations_to_determinacy": 1,
+      "n_undeclared_factors": 5
+    },
+    "sufficiency_curve": [
+      {
+        "declared": [],
+        "n": 0,
+        "residual_flip_rate": 0.5,
+        "search": "exhaustive_best_subset",
+        "max_cell_residual": 0.5,
+        "mixed_cells": 1,
+        "n_cells": 1
+      },
+      {
+        "declared": [
+          "desk_depth_m"
+        ],
+        "n": 1,
+        "residual_flip_rate": 0.0,
+        "search": "exhaustive_best_subset",
+        "max_cell_residual": 0.0,
+        "mixed_cells": 0,
+        "n_cells": 2
+      },
+      {
+        "declared": [
+          "desk_depth_m",
+          "cloud_profile"
+        ],
+        "n": 2,
+        "residual_flip_rate": 0.0,
+        "search": "exhaustive_best_subset",
+        "max_cell_residual": 0.0,
+        "mixed_cells": 0,
+        "n_cells": 6
+      },
+      {
+        "declared": [
+          "desk_depth_m",
+          "cloud_profile",
+          "n_directions"
+        ],
+        "n": 3,
+        "residual_flip_rate": 0.0,
+        "search": "exhaustive_best_subset",
+        "max_cell_residual": 0.0,
+        "mixed_cells": 0,
+        "n_cells": 12
+      },
+      {
+        "declared": [
+          "desk_depth_m",
+          "view_case",
+          "cloud_profile",
+          "n_directions"
+        ],
+        "n": 4,
+        "residual_flip_rate": 0.0,
+        "search": "exhaustive_best_subset",
+        "max_cell_residual": 0.0,
+        "mixed_cells": 0,
+        "n_cells": 24
+      },
+      {
+        "declared": [
+          "orientation_deg",
+          "desk_depth_m",
+          "view_case",
+          "cloud_profile",
+          "n_directions"
+        ],
+        "n": 5,
+        "residual_flip_rate": 0.0,
+        "search": "exhaustive_best_subset",
+        "max_cell_residual": 0.0,
+        "mixed_cells": 0,
+        "n_cells": 48
+      }
+    ],
+    "counters": {
+      "specifications_evaluated": 48,
+      "evaluation_failures": 0,
+      "grid_size": 48,
+      "undeclared_grid_size": 48
+    },
+    "wall_clock_s": 50.35
+  },
+  "controller_comparison_three_way_primary": {
+    "decision_type": "three_way_categorical_controller_comparison",
+    "category_rule": {
+      "positive_delta": "circadian_aware_higher",
+      "negative_delta": "glare_or_solar_higher",
+      "absolute_delta_at_most_tie_epsilon": "tie",
+      "tie_epsilon_lx": 1e-09
+    },
+    "n_specifications": 48,
+    "category_counts": {
+      "circadian_aware_higher": 24,
+      "tie": 24
+    },
+    "category_proportions": {
+      "circadian_aware_higher": 0.5,
+      "tie": 0.5
+    },
+    "modal_category_disagreement": 0.5,
+    "pairwise_category_disagreement": 0.5,
+    "category_entropy_bits": 1.0,
+    "minimum_declaration_set": {
+      "set": [
+        "desk_depth_m"
+      ],
+      "residual_disagreement": 0.0,
+      "max_cell_residual": 0.0,
+      "mixed_cells": 0,
+      "n_cells": 2,
+      "search": "exhaustive",
+      "tolerance": 0.01
+    },
+    "sufficiency_curve": [
+      {
+        "n_declared": 0,
+        "declared_set": [],
+        "residual_disagreement": 0.5,
+        "max_cell_residual": 0.5,
+        "mixed_cells": 1,
+        "n_cells": 1
+      },
+      {
+        "n_declared": 1,
+        "declared_set": [
+          "desk_depth_m"
+        ],
+        "residual_disagreement": 0.0,
+        "max_cell_residual": 0.0,
+        "mixed_cells": 0,
+        "n_cells": 2
+      },
+      {
+        "n_declared": 2,
+        "declared_set": [
+          "desk_depth_m",
+          "cloud_profile"
+        ],
+        "residual_disagreement": 0.0,
+        "max_cell_residual": 0.0,
+        "mixed_cells": 0,
+        "n_cells": 6
+      },
+      {
+        "n_declared": 3,
+        "declared_set": [
+          "desk_depth_m",
+          "cloud_profile",
+          "n_directions"
+        ],
+        "residual_disagreement": 0.0,
+        "max_cell_residual": 0.0,
+        "mixed_cells": 0,
+        "n_cells": 12
+      },
+      {
+        "n_declared": 4,
+        "declared_set": [
+          "desk_depth_m",
+          "view_case",
+          "cloud_profile",
+          "n_directions"
+        ],
+        "residual_disagreement": 0.0,
+        "max_cell_residual": 0.0,
+        "mixed_cells": 0,
+        "n_cells": 24
+      },
+      {
+        "n_declared": 5,
+        "declared_set": [
+          "orientation_deg",
+          "desk_depth_m",
+          "view_case",
+          "cloud_profile",
+          "n_directions"
+        ],
+        "residual_disagreement": 0.0,
+        "max_cell_residual": 0.0,
+        "mixed_cells": 0,
+        "n_cells": 48
+      }
+    ],
+    "factor_summary": [
+      {
+        "factor": "orientation_deg",
+        "by_level": {
+          "270": {
+            "n": 24,
+            "proportions": {
+              "circadian_aware_higher": 0.5,
+              "tie": 0.5
+            },
+            "modal_disagreement": 0.5
+          },
+          "90": {
+            "n": 24,
+            "proportions": {
+              "circadian_aware_higher": 0.5,
+              "tie": 0.5
+            },
+            "modal_disagreement": 0.5
+          }
+        },
+        "level_modal_disagreement_range": 0.0
+      },
+      {
+        "factor": "desk_depth_m",
+        "by_level": {
+          "2.5": {
+            "n": 24,
+            "proportions": {
+              "circadian_aware_higher": 1.0
+            },
+            "modal_disagreement": 0.0
+          },
+          "6.5": {
+            "n": 24,
+            "proportions": {
+              "tie": 1.0
+            },
+            "modal_disagreement": 0.0
+          }
+        },
+        "level_modal_disagreement_range": 0.0
+      },
+      {
+        "factor": "view_case",
+        "by_level": {
+          "back-wall-facing": {
+            "n": 24,
+            "proportions": {
+              "circadian_aware_higher": 0.5,
+              "tie": 0.5
+            },
+            "modal_disagreement": 0.5
+          },
+          "window-facing": {
+            "n": 24,
+            "proportions": {
+              "circadian_aware_higher": 0.5,
+              "tie": 0.5
+            },
+            "modal_disagreement": 0.5
+          }
+        },
+        "level_modal_disagreement_range": 0.0
+      },
+      {
+        "factor": "cloud_profile",
+        "by_level": {
+          "seasonal": {
+            "n": 16,
+            "proportions": {
+              "circadian_aware_higher": 0.5,
+              "tie": 0.5
+            },
+            "modal_disagreement": 0.5
+          },
+          "uniform_moderate": {
+            "n": 16,
+            "proportions": {
+              "circadian_aware_higher": 0.5,
+              "tie": 0.5
+            },
+            "modal_disagreement": 0.5
+          },
+          "uniform_overcast": {
+            "n": 16,
+            "proportions": {
+              "circadian_aware_higher": 0.5,
+              "tie": 0.5
+            },
+            "modal_disagreement": 0.5
+          }
+        },
+        "level_modal_disagreement_range": 0.0
+      },
+      {
+        "factor": "n_directions",
+        "by_level": {
+          "128": {
+            "n": 24,
+            "proportions": {
+              "circadian_aware_higher": 0.5,
+              "tie": 0.5
+            },
+            "modal_disagreement": 0.5
+          },
+          "256": {
+            "n": 24,
+            "proportions": {
+              "circadian_aware_higher": 0.5,
+              "tie": 0.5
+            },
+            "modal_disagreement": 0.5
+          }
+        },
+        "level_modal_disagreement_range": 0.0
+      }
+    ],
+    "interpretation_note": "This three-way audit retains ties separately; it must not be described as a binary rank-reversal rate."
+  },
+  "circadian_occupied_time_audit": {
+    "metric": "Circadian-aware seed-averaged occupied-time fraction at or above 250 lx",
+    "units": "fraction of occupied half-hour steps",
+    "decision": {
+      "type": "threshold",
+      "value": 0.95,
+      "kind": "ge",
+      "label": "At least 95% of occupied steps at or above 250 lx (exploratory)"
+    },
+    "mode": "full_factorial",
+    "n_specifications": 48,
+    "n_undeclared_factors": 5,
+    "envelope": {
+      "min": 0.7666666666666666,
+      "p05": 0.8,
+      "median": 0.9666666666666666,
+      "mean": 0.9354166666666668,
+      "p95": 0.9666666666666666,
+      "max": 0.9666666666666666,
+      "spread": 0.19999999999999996,
+      "ratio_max_min": 1.2608695652173914,
+      "crosses_zero": false,
+      "spread_pct_of_median": 20.68965517241379,
+      "n": 48
+    },
+    "pass_rate": 0.5833333333333334,
+    "pairwise_disagreement": 0.4861111111111111,
+    "comparison_outcomes": null,
+    "flip_rate": 0.41666666666666663,
+    "decision_entropy_bits": 0.9798687566511528,
+    "determinate": false,
+    "attribution_value": {
+      "view_case": 0.3275109170305645,
+      "orientation_deg": 0.13601811418405144,
+      "desk_depth_m": 0.11790393013100432,
+      "cloud_profile": 0.012615235322659032,
+      "n_directions": 0.00016173378618793363
+    },
+    "attribution_decision": {
+      "view_case": 0.7142857142857142,
+      "orientation_deg": 0.028571428571428557,
+      "desk_depth_m": 0.028571428571428557,
+      "cloud_profile": 0.014285714285714284,
+      "n_directions": 0.0
+    },
+    "decision_flip_by_factor": {
+      "view_case": 0.8333333333333334,
+      "orientation_deg": 0.16666666666666663,
+      "desk_depth_m": 0.16666666666666663,
+      "cloud_profile": 0.125,
+      "n_directions": 0.0
+    },
+    "minimum_declaration_set": {
+      "set": [
+        "orientation_deg",
+        "desk_depth_m",
+        "view_case",
+        "cloud_profile"
+      ],
+      "residual_flip_rate": 0.0,
+      "search": "exhaustive",
+      "baseline_flip_rate": 0.41666666666666663,
+      "tolerance": 0.01,
+      "max_cell_residual": 0.0,
+      "mixed_cells": 0,
+      "n_cells": 24
+    },
+    "profile": {
+      "top_factor": "view_case",
+      "top_factor_share": 0.5511703864997268,
+      "herfindahl": 0.39600849767777657,
+      "shape": "mixed",
+      "declarations_to_determinacy": 4,
+      "n_undeclared_factors": 5
+    },
+    "sufficiency_curve": [
+      {
+        "declared": [],
+        "n": 0,
+        "residual_flip_rate": 0.41666666666666663,
+        "search": "exhaustive_best_subset",
+        "max_cell_residual": 0.41666666666666663,
+        "mixed_cells": 1,
+        "n_cells": 1
+      },
+      {
+        "declared": [
+          "view_case"
+        ],
+        "n": 1,
+        "residual_flip_rate": 0.08333333333333333,
+        "search": "exhaustive_best_subset",
+        "max_cell_residual": 0.16666666666666666,
+        "mixed_cells": 1,
+        "n_cells": 2
+      },
+      {
+        "declared": [
+          "desk_depth_m",
+          "view_case"
+        ],
+        "n": 2,
+        "residual_flip_rate": 0.08333333333333333,
+        "search": "exhaustive_best_subset",
+        "max_cell_residual": 0.3333333333333333,
+        "mixed_cells": 1,
+        "n_cells": 4
+      },
+      {
+        "declared": [
+          "orientation_deg",
+          "desk_depth_m",
+          "view_case"
+        ],
+        "n": 3,
+        "residual_flip_rate": 0.041666666666666664,
+        "search": "exhaustive_best_subset",
+        "max_cell_residual": 0.33333333333333337,
+        "mixed_cells": 1,
+        "n_cells": 8
+      },
+      {
+        "declared": [
+          "orientation_deg",
+          "desk_depth_m",
+          "view_case",
+          "cloud_profile"
+        ],
+        "n": 4,
+        "residual_flip_rate": 0.0,
+        "search": "exhaustive_best_subset",
+        "max_cell_residual": 0.0,
+        "mixed_cells": 0,
+        "n_cells": 24
+      },
+      {
+        "declared": [
+          "orientation_deg",
+          "desk_depth_m",
+          "view_case",
+          "cloud_profile",
+          "n_directions"
+        ],
+        "n": 5,
+        "residual_flip_rate": 0.0,
+        "search": "exhaustive_best_subset",
+        "max_cell_residual": 0.0,
+        "mixed_cells": 0,
+        "n_cells": 48
+      }
+    ],
+    "counters": {
+      "specifications_evaluated": 48,
+      "evaluation_failures": 0,
+      "grid_size": 48,
+      "undeclared_grid_size": 48
+    },
+    "wall_clock_s": 0.0
+  },
+  "glare_solar_occupied_time_audit": {
+    "metric": "Glare-or-solar seed-averaged occupied-time fraction at or above 250 lx",
+    "units": "fraction of occupied half-hour steps",
+    "decision": {
+      "type": "threshold",
+      "value": 0.95,
+      "kind": "ge",
+      "label": "At least 95% of occupied steps at or above 250 lx (exploratory)"
+    },
+    "mode": "full_factorial",
+    "n_specifications": 48,
+    "n_undeclared_factors": 5,
+    "envelope": {
+      "min": 0.7666666666666666,
+      "p05": 0.7666666666666666,
+      "median": 0.9666666666666666,
+      "mean": 0.9298611111111112,
+      "p95": 0.9666666666666666,
+      "max": 0.9666666666666666,
+      "spread": 0.19999999999999996,
+      "ratio_max_min": 1.2608695652173914,
+      "crosses_zero": false,
+      "spread_pct_of_median": 20.68965517241379,
+      "n": 48
+    },
+    "pass_rate": 0.5833333333333334,
+    "pairwise_disagreement": 0.4861111111111111,
+    "comparison_outcomes": null,
+    "flip_rate": 0.41666666666666663,
+    "decision_entropy_bits": 0.9798687566511528,
+    "determinate": false,
+    "attribution_value": {
+      "view_case": 0.34734759490540157,
+      "desk_depth_m": 0.15147768022752545,
+      "orientation_deg": 0.10399406454803944,
+      "cloud_profile": 0.01656980338815387,
+      "n_directions": 0.0001236552491653263
+    },
+    "attribution_decision": {
+      "view_case": 0.7142857142857142,
+      "orientation_deg": 0.028571428571428557,
+      "desk_depth_m": 0.028571428571428557,
+      "cloud_profile": 0.014285714285714284,
+      "n_directions": 0.0
+    },
+    "decision_flip_by_factor": {
+      "view_case": 0.8333333333333334,
+      "orientation_deg": 0.16666666666666663,
+      "desk_depth_m": 0.16666666666666663,
+      "cloud_profile": 0.125,
+      "n_directions": 0.0
+    },
+    "minimum_declaration_set": {
+      "set": [
+        "orientation_deg",
+        "desk_depth_m",
+        "view_case",
+        "cloud_profile"
+      ],
+      "residual_flip_rate": 0.0,
+      "search": "exhaustive",
+      "baseline_flip_rate": 0.41666666666666663,
+      "tolerance": 0.01,
+      "max_cell_residual": 0.0,
+      "mixed_cells": 0,
+      "n_cells": 24
+    },
+    "profile": {
+      "top_factor": "view_case",
+      "top_factor_share": 0.56067864271457,
+      "herfindahl": 0.4030399878884939,
+      "shape": "mixed",
+      "declarations_to_determinacy": 4,
+      "n_undeclared_factors": 5
+    },
+    "sufficiency_curve": [
+      {
+        "declared": [],
+        "n": 0,
+        "residual_flip_rate": 0.41666666666666663,
+        "search": "exhaustive_best_subset",
+        "max_cell_residual": 0.41666666666666663,
+        "mixed_cells": 1,
+        "n_cells": 1
+      },
+      {
+        "declared": [
+          "view_case"
+        ],
+        "n": 1,
+        "residual_flip_rate": 0.08333333333333333,
+        "search": "exhaustive_best_subset",
+        "max_cell_residual": 0.16666666666666666,
+        "mixed_cells": 1,
+        "n_cells": 2
+      },
+      {
+        "declared": [
+          "desk_depth_m",
+          "view_case"
+        ],
+        "n": 2,
+        "residual_flip_rate": 0.08333333333333333,
+        "search": "exhaustive_best_subset",
+        "max_cell_residual": 0.3333333333333333,
+        "mixed_cells": 1,
+        "n_cells": 4
+      },
+      {
+        "declared": [
+          "orientation_deg",
+          "desk_depth_m",
+          "view_case"
+        ],
+        "n": 3,
+        "residual_flip_rate": 0.041666666666666664,
+        "search": "exhaustive_best_subset",
+        "max_cell_residual": 0.33333333333333337,
+        "mixed_cells": 1,
+        "n_cells": 8
+      },
+      {
+        "declared": [
+          "orientation_deg",
+          "desk_depth_m",
+          "view_case",
+          "cloud_profile"
+        ],
+        "n": 4,
+        "residual_flip_rate": 0.0,
+        "search": "exhaustive_best_subset",
+        "max_cell_residual": 0.0,
+        "mixed_cells": 0,
+        "n_cells": 24
+      },
+      {
+        "declared": [
+          "orientation_deg",
+          "desk_depth_m",
+          "view_case",
+          "cloud_profile",
+          "n_directions"
+        ],
+        "n": 5,
+        "residual_flip_rate": 0.0,
+        "search": "exhaustive_best_subset",
+        "max_cell_residual": 0.0,
+        "mixed_cells": 0,
+        "n_cells": 48
+      }
+    ],
+    "counters": {
+      "specifications_evaluated": 48,
+      "evaluation_failures": 0,
+      "grid_size": 48,
+      "undeclared_grid_size": 48
+    },
+    "wall_clock_s": 0.0
+  },
+  "numerical_resolution_sensitivity": {
+    "n_paired_physical_environmental_scenarios": 24,
+    "n_category_changes_between_128_and_256": 0,
+    "category_change_fraction": 0.0,
+    "mean_absolute_change_in_controller_delta_lx": 17.72631661419574,
+    "median_absolute_change_in_controller_delta_lx": 0.007789845790853178,
+    "maximum_absolute_change_in_controller_delta_lx": 175.07316094099974,
+    "interpretation": "Paired quadrature-resolution sensitivity over the declared scenarios; not validation against an independent renderer."
+  },
+  "behavior_seed_sensitivity": {
+    "n_seed_level_paired_comparisons": 240,
+    "behavior_seed_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "category_counts": {
+      "circadian_aware_higher": 118,
+      "tie": 122
+    },
+    "mean_delta_medi_lx": 57.18514651653849,
+    "sd_delta_medi_lx": 117.4140891726966,
+    "min_delta_medi_lx": 0.0,
+    "max_delta_medi_lx": 553.2145378988685,
+    "interpretation": "Seed-level matched comparisons are stochastic replicates. They are not independent physical scenarios and are not counted as declaration factors."
+  },
+  "declaration_set_interpretation": "Minimum sets condition the simulated decision on selected scenario/method factors in this finite grid. Physical scenario factors are not automatically reporting errors or epistemic uncertainty.",
+  "wall_clock_s": 50.44
+}

@@ -1,0 +1,9 @@
+{
+  "n_paired_physical_environmental_scenarios": 24,
+  "n_category_changes_between_128_and_256": 0,
+  "category_change_fraction": 0.0,
+  "mean_absolute_change_in_controller_delta_lx": 17.72631661419574,
+  "median_absolute_change_in_controller_delta_lx": 0.007789845790853178,
+  "maximum_absolute_change_in_controller_delta_lx": 175.07316094099974,
+  "interpretation": "Paired quadrature-resolution sensitivity over the declared scenarios; not validation against an independent renderer."
+}

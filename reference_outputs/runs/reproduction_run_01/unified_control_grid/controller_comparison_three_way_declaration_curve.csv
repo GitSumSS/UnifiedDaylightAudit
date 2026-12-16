@@ -1,0 +1,7 @@
+﻿n_declared,declared_set,residual_disagreement,max_cell_residual,mixed_cells,n_cells
+0,[],0.5,0.5,1,1
+1,"[""desk_depth_m""]",0.0,0.0,0,2
+2,"[""desk_depth_m"", ""cloud_profile""]",0.0,0.0,0,6
+3,"[""desk_depth_m"", ""cloud_profile"", ""n_directions""]",0.0,0.0,0,12
+4,"[""desk_depth_m"", ""view_case"", ""cloud_profile"", ""n_directions""]",0.0,0.0,0,24
+5,"[""orientation_deg"", ""desk_depth_m"", ""view_case"", ""cloud_profile"", ""n_directions""]",0.0,0.0,0,48

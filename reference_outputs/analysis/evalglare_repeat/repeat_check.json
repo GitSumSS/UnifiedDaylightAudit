@@ -1,0 +1,25 @@
+{
+  "n_states": 72,
+  "eg_dgp": {
+    "median_abs_difference": 0.00015700000000000436,
+    "max_abs_difference": 0.0007860000000000089
+  },
+  "eg_lux_vertical": {
+    "median_abs_difference": 2.9880959999999845,
+    "max_abs_difference": 11.758573999999953,
+    "median_relative_difference": 0.0025987002351744977,
+    "max_relative_difference": 0.017795985552858433
+  },
+  "eg_dgp_image5": {
+    "median_abs_difference": 0.00015950000000002074,
+    "max_abs_difference": 0.0008050000000000002
+  },
+  "eg_dgp_task5": {
+    "median_abs_difference": 0.00020900000000000085,
+    "max_abs_difference": 0.0014750000000000318
+  },
+  "classification_changes": {
+    "0.35": 0,
+    "0.38": 0
+  }
+}

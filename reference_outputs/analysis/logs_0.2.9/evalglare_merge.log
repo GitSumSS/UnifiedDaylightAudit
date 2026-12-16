@@ -1,0 +1,24 @@
+{
+ "0.35": {
+  "n": 540,
+  "both_exceed": 87,
+  "proxy_only": 2,
+  "evalglare_only": 25,
+  "neither": 426,
+  "agreement": 0.95,
+  "cohen_kappa": 0.8354476095887318,
+  "sensitivity_proxy": 0.7767857142857143,
+  "specificity_proxy": 0.9953271028037384
+ },
+ "0.38": {
+  "n": 540,
+  "both_exceed": 70,
+  "proxy_only": 3,
+  "evalglare_only": 15,
+  "neither": 452,
+  "agreement": 0.9666666666666667,
+  "cohen_kappa": 0.866684954052942,
+  "sensitivity_proxy": 0.8235294117647058,
+  "specificity_proxy": 0.9934065934065934
+ }
+}

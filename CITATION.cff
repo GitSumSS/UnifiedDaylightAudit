@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata. A DOI-bearing archive of the exact release should be cited once one has been deposited."
+title: "UnifiedDaylightAudit: decision-stability audit of simulated melanopic daylight exposure"
+version: "0.2.9"
+type: software
+authors:
+  - family-names: "Islam"
+    given-names: "Mehedi"
+repository-code: "https://github.com/GitSumSS/UnifiedDaylightAudit"
+license: MIT
+keywords:
+  - melanopic daylight
+  - decision stability
+  - daylight simulation
+  - reporting protocol

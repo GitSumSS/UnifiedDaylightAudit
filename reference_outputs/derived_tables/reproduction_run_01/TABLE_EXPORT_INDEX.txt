@@ -1,0 +1,21 @@
+Freshly exported from run folder: reproduction_run_01
+Files:
+circadian_occupied_time_declaration_curve.csv
+controller_comparison_binary_declaration_curve.csv
+controller_comparison_three_way_declaration_curve.csv
+controller_comparison_three_way_primary_audit.json
+declaration_sufficiency_curve.csv
+factor_attribution.csv
+factor_attribution_binary_audits.csv
+factor_attribution_three_way_audit.csv
+glare_solar_occupied_time_declaration_curve.csv
+melanopic_audit_summary.json
+melanopic_specifications.csv
+numerical_resolution_sensitivity.csv
+numerical_resolution_sensitivity_summary.json
+reference_metadata.json
+run_metadata.json
+run_summary.json
+unified_control_grid_summary.json
+unified_scenario_grid.csv
+unified_seed_level_results.csv

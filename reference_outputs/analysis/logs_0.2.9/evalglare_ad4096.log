@@ -1,0 +1,19 @@
+  5 scenes with a state within 0.02 of 0.38 in /home/claude/work/evalglare_dynamic
+  1/5 dynamic_o90_m7_cl0.80_t10.00_c0.25 (125 s; elapsed 125 s)
+  5 scenes with a state within 0.02 of 0.38 in /home/claude/work/evalglare_dynamic
+  1/5 dynamic_o90_m7_cl0.80_t10.00_c0.25 (cached; elapsed 0 s)
+  2/5 dynamic_o90_m7_cl0.80_t12.00_c0.25 (131 s; elapsed 131 s)
+  3/5 dynamic_o270_m1_cl0.15_t12.00_c0.00 (126 s; elapsed 257 s)
+  4/5 dynamic_o270_m1_cl0.15_t15.00_c0.25 (114 s; elapsed 371 s)
+  5/5 dynamic_o270_m7_cl0.80_t10.00_c0.00 (117 s; elapsed 489 s)
+{
+ "n": 20,
+ "both_exceed": 0,
+ "proxy_only": 0,
+ "evalglare_only": 2,
+ "neither": 18,
+ "agreement": 0.9,
+ "cohen_kappa": 0.0,
+ "sensitivity_proxy": 0.0,
+ "specificity_proxy": 1.0
+}

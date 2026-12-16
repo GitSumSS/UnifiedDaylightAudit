@@ -1,0 +1,198 @@
+{
+  "n_cases": 144,
+  "ratio_radiance_over_model_192": {
+    "median": 1.178160419837592,
+    "p5": 0.6172859861192892,
+    "p25": 0.8636856851820198,
+    "p75": 1.2898466889564997,
+    "p95": 1.3884434758876043,
+    "min": 0.5058034368741007,
+    "max": 1.5384661984384385
+  },
+  "ratio_radiance_over_model_converged": {
+    "median": 1.1990519759227962,
+    "p5": 0.621629954933883,
+    "p25": 0.8592243885446182,
+    "p75": 1.256140548642855,
+    "p95": 1.3301885760616854,
+    "min": 0.5111485235748835,
+    "max": 1.5523840023348296
+  },
+  "median_abs_relative_difference_192": 0.2165384824845104,
+  "share_within_20pct_192": 0.4513888888888889,
+  "ratio_horizontal_median": 1.0126887119509438,
+  "ratio_beam_enters_window": {
+    "n": 48,
+    "median": 1.0690128637227074,
+    "p5": 0.5288947308458232,
+    "p25": 0.6751265002116109,
+    "p75": 1.3123797667669457,
+    "p95": 1.4423311425596033,
+    "min": 0.5058034368741007,
+    "max": 1.5384661984384385
+  },
+  "ratio_no_beam": {
+    "n": 96,
+    "median": 1.1957149860514458,
+    "p5": 0.7449747136450986,
+    "p25": 0.9226493861383077,
+    "p75": 1.2893616660814085,
+    "p95": 1.3697461151752477,
+    "min": 0.65209771166807,
+    "max": 1.4184051314501587
+  },
+  "view_contrast_E270_over_E90": {
+    "model_median": 3.0162615682467733,
+    "radiance_median": 5.683280707088668
+  },
+  "full_grid_propagation": {
+    "blind_specific_ratios": false,
+    "n_settings": 1152,
+    "model_range_lx": [
+      109.95453089953939,
+      3648.5209657122755
+    ],
+    "scaled_range_lx": [
+      76.31800457744983,
+      4915.590907848953
+    ],
+    "by_threshold": {
+      "150": {
+        "model_minority_share": 0.03559027777777779,
+        "scaled_minority_share": 0.03385416666666663,
+        "model_pairwise_disagreement": 0.06864721981095681,
+        "scaled_pairwise_disagreement": 0.06541612413194438,
+        "labels_changed": 8
+      },
+      "200": {
+        "model_minority_share": 0.04774305555555558,
+        "scaled_minority_share": 0.07725694444444442,
+        "model_pairwise_disagreement": 0.09092731240354943,
+        "scaled_pairwise_disagreement": 0.1425766179591049,
+        "labels_changed": 54
+      },
+      "250": {
+        "model_minority_share": 0.12152777777777779,
+        "scaled_minority_share": 0.1371527777777778,
+        "model_pairwise_disagreement": 0.2135175540123457,
+        "scaled_pairwise_disagreement": 0.23668378665123457,
+        "labels_changed": 46
+      },
+      "300": {
+        "model_minority_share": 0.171875,
+        "scaled_minority_share": 0.17447916666666663,
+        "model_pairwise_disagreement": 0.28466796875,
+        "scaled_pairwise_disagreement": 0.2880723741319444,
+        "labels_changed": 55
+      },
+      "500": {
+        "model_minority_share": 0.36458333333333337,
+        "scaled_minority_share": 0.3949652777777778,
+        "model_pairwise_disagreement": 0.4633246527777778,
+        "scaled_pairwise_disagreement": 0.47793541425540126,
+        "labels_changed": 101
+      }
+    }
+  },
+  "full_grid_propagation_blind_specific": {
+    "blind_specific_ratios": true,
+    "n_settings": 1152,
+    "model_range_lx": [
+      109.95453089953939,
+      3648.5209657122755
+    ],
+    "scaled_range_lx": [
+      69.59584005487703,
+      4915.590907848953
+    ],
+    "by_threshold": {
+      "150": {
+        "model_minority_share": 0.03559027777777779,
+        "scaled_minority_share": 0.03993055555555558,
+        "model_pairwise_disagreement": 0.06864721981095681,
+        "scaled_pairwise_disagreement": 0.07667221257716055,
+        "labels_changed": 11
+      },
+      "200": {
+        "model_minority_share": 0.04774305555555558,
+        "scaled_minority_share": 0.09461805555555558,
+        "model_pairwise_disagreement": 0.09092731240354943,
+        "scaled_pairwise_disagreement": 0.17133095823688277,
+        "labels_changed": 72
+      },
+      "250": {
+        "model_minority_share": 0.12152777777777779,
+        "scaled_minority_share": 0.15885416666666663,
+        "model_pairwise_disagreement": 0.2135175540123457,
+        "scaled_pairwise_disagreement": 0.26723904079861105,
+        "labels_changed": 59
+      },
+      "300": {
+        "model_minority_share": 0.171875,
+        "scaled_minority_share": 0.1953125,
+        "model_pairwise_disagreement": 0.28466796875,
+        "scaled_pairwise_disagreement": 0.3143310546875,
+        "labels_changed": 63
+      },
+      "500": {
+        "model_minority_share": 0.36458333333333337,
+        "scaled_minority_share": 0.4131944444444444,
+        "model_pairwise_disagreement": 0.4633246527777778,
+        "scaled_pairwise_disagreement": 0.4849295910493827,
+        "labels_changed": 98
+      }
+    }
+  },
+  "blind_comparison": {
+    "n_paired": 24,
+    "ratio_open_blind": {
+      "median": 1.175894370569437,
+      "p5": 0.5625780752905122,
+      "p95": 1.369433675977297,
+      "min": 0.5273825210606776,
+      "max": 1.433657249143653
+    },
+    "ratio_half_lowered_blind": {
+      "median": 1.1444953523979418,
+      "p5": 0.5068149989294631,
+      "p95": 1.391674243819456,
+      "min": 0.47060261696938616,
+      "max": 1.4498411246078209
+    },
+    "blind_over_open_ratio": {
+      "median": 0.9119190214708647,
+      "p5": 0.856497949080463,
+      "p95": 1.0529756137139483,
+      "min": 0.8433734196847164,
+      "max": 1.0585151726984936
+    },
+    "correlation_of_ratios": 0.9504839288362998,
+    "median_ratio_by_view_heading": {
+      "open": {
+        "0": 1.1559761929972876,
+        "90": 0.7424951933427891,
+        "180": 1.3166651855148213,
+        "270": 1.2794621290902355
+      },
+      "half_lowered": {
+        "0": 1.1600193235431333,
+        "90": 0.6658500519802799,
+        "180": 1.131858619705953,
+        "270": 1.3436884148453754
+      }
+    }
+  },
+  "static_decision_link": {
+    "threshold_lx": 250.0,
+    "assumption": "mEDI scales with photopic vertical illuminance (spectrally grey interior transport)",
+    "model_minority_share": 0.04166666666666663,
+    "model_pairwise_disagreement": 0.07986111111111105,
+    "radiance_scaled_minority_share": 0.04861111111111116,
+    "radiance_scaled_pairwise_disagreement": 0.09249614197530873,
+    "labels_changed": 1,
+    "n": 144,
+    "labels_changed_model_pass_to_fail": 1,
+    "labels_changed_fail_to_pass": 0
+  },
+  "benchmark_model_matches_study_medi_max_abs_lx": 0.0
+}

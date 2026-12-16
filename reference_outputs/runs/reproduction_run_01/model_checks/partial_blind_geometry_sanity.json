@@ -1,0 +1,103 @@
+{
+  "status": "passed",
+  "check_type": "internal_equation_and_geometry_sanity_check",
+  "coverage_levels": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "shade": "roller_dark",
+  "room_window_sill_m": 0.8,
+  "room_window_head_m": 2.7,
+  "records": [
+    {
+      "coverage": 0.0,
+      "specular_fraction": 1.0,
+      "diffuse_fraction": 0.0,
+      "shade_edge_height_m": 2.7,
+      "checks": {
+        "specular_fraction_identity": true,
+        "diffuse_fraction_identity": true,
+        "shade_edge_identity": true,
+        "spectrum_finite": true,
+        "fractions_nonnegative": true,
+        "specular_nonincreasing": true,
+        "diffuse_nondecreasing": true,
+        "edge_moves_downward": true
+      },
+      "passed": true
+    },
+    {
+      "coverage": 0.25,
+      "specular_fraction": 0.755,
+      "diffuse_fraction": 0.0225,
+      "shade_edge_height_m": 2.225,
+      "checks": {
+        "specular_fraction_identity": true,
+        "diffuse_fraction_identity": true,
+        "shade_edge_identity": true,
+        "spectrum_finite": true,
+        "fractions_nonnegative": true,
+        "specular_nonincreasing": true,
+        "diffuse_nondecreasing": true,
+        "edge_moves_downward": true
+      },
+      "passed": true
+    },
+    {
+      "coverage": 0.5,
+      "specular_fraction": 0.51,
+      "diffuse_fraction": 0.045,
+      "shade_edge_height_m": 1.75,
+      "checks": {
+        "specular_fraction_identity": true,
+        "diffuse_fraction_identity": true,
+        "shade_edge_identity": true,
+        "spectrum_finite": true,
+        "fractions_nonnegative": true,
+        "specular_nonincreasing": true,
+        "diffuse_nondecreasing": true,
+        "edge_moves_downward": true
+      },
+      "passed": true
+    },
+    {
+      "coverage": 0.75,
+      "specular_fraction": 0.265,
+      "diffuse_fraction": 0.0675,
+      "shade_edge_height_m": 1.2750000000000001,
+      "checks": {
+        "specular_fraction_identity": true,
+        "diffuse_fraction_identity": true,
+        "shade_edge_identity": true,
+        "spectrum_finite": true,
+        "fractions_nonnegative": true,
+        "specular_nonincreasing": true,
+        "diffuse_nondecreasing": true,
+        "edge_moves_downward": true
+      },
+      "passed": true
+    },
+    {
+      "coverage": 1.0,
+      "specular_fraction": 0.02,
+      "diffuse_fraction": 0.09,
+      "shade_edge_height_m": 0.8,
+      "checks": {
+        "specular_fraction_identity": true,
+        "diffuse_fraction_identity": true,
+        "shade_edge_identity": true,
+        "spectrum_finite": true,
+        "fractions_nonnegative": true,
+        "specular_nonincreasing": true,
+        "diffuse_nondecreasing": true,
+        "edge_moves_downward": true
+      },
+      "passed": true
+    }
+  ],
+  "physical_validation": "not_performed",
+  "interpretation": "Checks the code's declared partial-blind equations and edge geometry only. It is not an independent-renderer comparison or empirical validation."
+}

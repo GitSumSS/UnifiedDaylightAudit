@@ -1,0 +1,246 @@
+{
+  "package_version": "0.2.2-unified",
+  "run_mode": "core",
+  "status": "completed",
+  "checks": {
+    "partial_blind_internal_geometry_check_passed": true,
+    "official_action_spectra_loaded": true,
+    "official_solar_spectrum_loaded": true,
+    "static_audit_is_full_factorial": true,
+    "static_audit_grid_size_is_1152": true,
+    "static_audit_evaluation_failures_zero": true,
+    "unified_grid_complete": true
+  },
+  "static_audit": {
+    "n_specifications": 1152,
+    "tolerance": 0.01,
+    "directions": 192,
+    "baseline_flip_rate": 0.12152777777777779,
+    "minimum_declaration_set": {
+      "set": [
+        "view_heading_deg",
+        "hour",
+        "cloud_cover",
+        "month",
+        "blind_coverage"
+      ],
+      "residual_flip_rate": 0.005208333333333333,
+      "search": "exhaustive",
+      "baseline_flip_rate": 0.12152777777777779,
+      "tolerance": 0.01,
+      "max_cell_residual": 0.5,
+      "mixed_cells": 4,
+      "n_cells": 288
+    }
+  },
+  "reference_inputs": {
+    "reference_dir": "source/reference_data",
+    "official_action_spectra": true,
+    "official_solar_spectrum": true,
+    "official_daylight_components": false,
+    "cie_photopic_md5": "f389958555461a7d9a7562145e8ca9c0",
+    "cie_aopic_md5": "f1ddfef144176812c3cb9d8fba1f3141",
+    "astm_e490_nm_sha256": "15e94b52340dc13c5acfb97023fe193b695588e4513e0620f658126fb3802688",
+    "model_grid_nm": {
+      "start": 380.0,
+      "stop": 780.0,
+      "step": 5.0
+    },
+    "photopic_peak_nm": 555.0,
+    "melanopic_peak_nm": 490.0,
+    "k_mel_v_d65_derived_W_per_lm": 0.0013264190212874294,
+    "k_mel_v_d65_official_W_per_lm": 0.0013262,
+    "k_mel_deviation_pct": 0.0165149515479846,
+    "der_d65_numerical": 1.00016514951548,
+    "spectral_provenance": {
+      "official_action_spectra": true,
+      "official_daylight_components": false,
+      "official_solar_spectrum": true
+    }
+  },
+  "model_checks": {
+    "partial_blind_internal_geometry": {
+      "status": "passed",
+      "check_type": "internal_equation_and_geometry_sanity_check",
+      "coverage_levels": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "shade": "roller_dark",
+      "room_window_sill_m": 0.8,
+      "room_window_head_m": 2.7,
+      "records": [
+        {
+          "coverage": 0.0,
+          "specular_fraction": 1.0,
+          "diffuse_fraction": 0.0,
+          "shade_edge_height_m": 2.7,
+          "checks": {
+            "specular_fraction_identity": true,
+            "diffuse_fraction_identity": true,
+            "shade_edge_identity": true,
+            "spectrum_finite": true,
+            "fractions_nonnegative": true,
+            "specular_nonincreasing": true,
+            "diffuse_nondecreasing": true,
+            "edge_moves_downward": true
+          },
+          "passed": true
+        },
+        {
+          "coverage": 0.25,
+          "specular_fraction": 0.755,
+          "diffuse_fraction": 0.0225,
+          "shade_edge_height_m": 2.225,
+          "checks": {
+            "specular_fraction_identity": true,
+            "diffuse_fraction_identity": true,
+            "shade_edge_identity": true,
+            "spectrum_finite": true,
+            "fractions_nonnegative": true,
+            "specular_nonincreasing": true,
+            "diffuse_nondecreasing": true,
+            "edge_moves_downward": true
+          },
+          "passed": true
+        },
+        {
+          "coverage": 0.5,
+          "specular_fraction": 0.51,
+          "diffuse_fraction": 0.045,
+          "shade_edge_height_m": 1.75,
+          "checks": {
+            "specular_fraction_identity": true,
+            "diffuse_fraction_identity": true,
+            "shade_edge_identity": true,
+            "spectrum_finite": true,
+            "fractions_nonnegative": true,
+            "specular_nonincreasing": true,
+            "diffuse_nondecreasing": true,
+            "edge_moves_downward": true
+          },
+          "passed": true
+        },
+        {
+          "coverage": 0.75,
+          "specular_fraction": 0.265,
+          "diffuse_fraction": 0.0675,
+          "shade_edge_height_m": 1.2750000000000001,
+          "checks": {
+            "specular_fraction_identity": true,
+            "diffuse_fraction_identity": true,
+            "shade_edge_identity": true,
+            "spectrum_finite": true,
+            "fractions_nonnegative": true,
+            "specular_nonincreasing": true,
+            "diffuse_nondecreasing": true,
+            "edge_moves_downward": true
+          },
+          "passed": true
+        },
+        {
+          "coverage": 1.0,
+          "specular_fraction": 0.02,
+          "diffuse_fraction": 0.09,
+          "shade_edge_height_m": 0.8,
+          "checks": {
+            "specular_fraction_identity": true,
+            "diffuse_fraction_identity": true,
+            "shade_edge_identity": true,
+            "spectrum_finite": true,
+            "fractions_nonnegative": true,
+            "specular_nonincreasing": true,
+            "diffuse_nondecreasing": true,
+            "edge_moves_downward": true
+          },
+          "passed": true
+        }
+      ],
+      "physical_validation": "not_performed",
+      "interpretation": "Checks the code's declared partial-blind equations and edge geometry only. It is not an independent-renderer comparison or empirical validation."
+    }
+  },
+  "spectral_self_check": {
+    "d65_chromaticity": [
+      0.31272,
+      0.32901
+    ],
+    "d65_chromaticity_target": [
+      0.31272,
+      0.32903
+    ],
+    "d65_chromaticity_error": 2e-05,
+    "der_d65": 1.000165,
+    "der_d65_error_pct": 0.0165,
+    "k_mel_v_d65_derived": 0.0013264190212874294,
+    "k_mel_v_d65_official": 0.0013262,
+    "k_mel_deviation_pct": 0.0165,
+    "official_action_spectra_loaded": true,
+    "official_solar_spectrum_loaded": true,
+    "official_daylight_components_loaded": false
+  },
+  "k_mel_calibration": {
+    "k_mel": 0.0013264190212874294,
+    "deviation_pct": 0.0165149515479846
+  },
+  "spectral_biases_documented_by_model": {
+    "one_bounce_canopy": {
+      "magnitude": "unquantified",
+      "detail": "Foliage is a slab with a Beer-Lambert interception probability, not resolved geometry.",
+      "fix": "none in this version; treat canopy scenarios as indicative.",
+      "affects": "canopy scenarios only."
+    }
+  },
+  "scientific_cautions": [
+    "The 250 lx threshold is exploratory and is not a certification result.",
+    "Uniform grid weights define the analysis; they are not empirical probabilities.",
+    "The static 1,152-setting audit is one eye-level snapshot per specification; the unified grid is a two-date control simulation.",
+    "The analytic action-spectrum level is a legacy scalar calibration perturbation, not a second measured action spectrum.",
+    "Scenario factors include real physical conditions and should not all be described as reporting errors.",
+    "Behaviour seeds are treated as within-specification stochastic replicates, not declaration factors.",
+    "The partial-blind check validates implementation equations and geometry only; it is not an independent renderer or physical validation.",
+    "Software repeatability does not substitute for physical validation or external-renderer comparison.",
+    "The synthetic benchmark-scoring and original E2 optimizer-ranking experiments are not primary analyses."
+  ],
+  "unified_control_grid": {
+    "n_specifications": 48,
+    "n_controller_runs": 480,
+    "wall_clock_s": 50.44,
+    "controller_comparison_modal_category_disagreement": 0.5,
+    "controller_comparison_three_way_counts": {
+      "circadian_aware_higher": 24,
+      "tie": 24
+    },
+    "controller_comparison_minimum_declarations": {
+      "set": [
+        "desk_depth_m"
+      ],
+      "residual_disagreement": 0.0,
+      "max_cell_residual": 0.0,
+      "mixed_cells": 0,
+      "n_cells": 2,
+      "search": "exhaustive",
+      "tolerance": 0.01
+    },
+    "circadian_occupied_time_minority_share": 0.41666666666666663,
+    "circadian_occupied_time_minimum_declarations": {
+      "set": [
+        "orientation_deg",
+        "desk_depth_m",
+        "view_case",
+        "cloud_profile"
+      ],
+      "residual_flip_rate": 0.0,
+      "search": "exhaustive",
+      "baseline_flip_rate": 0.41666666666666663,
+      "tolerance": 0.01,
+      "max_cell_residual": 0.0,
+      "mixed_cells": 0,
+      "n_cells": 24
+    },
+    "glare_solar_occupied_time_minority_share": 0.41666666666666663
+  }
+}

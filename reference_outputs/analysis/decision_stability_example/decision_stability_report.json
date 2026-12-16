@@ -1,0 +1,340 @@
+{
+  "n_settings": 1152,
+  "value_column": "medi_lx",
+  "factors": [
+    "view_heading_deg",
+    "eye_height_m",
+    "hour",
+    "cloud_cover",
+    "month",
+    "blind_coverage",
+    "action_spectrum"
+  ],
+  "value_range": [
+    109.95453089953939,
+    3648.5209657122755
+  ],
+  "max_to_min_ratio": 33.182088412943784,
+  "complete_factorial": true,
+  "by_threshold": {
+    "150.0": {
+      "threshold": 150.0,
+      "pass_fraction": 0.9644097222222222,
+      "minority_share": 0.03559027777777779,
+      "pairwise_disagreement": 0.06864721981095681,
+      "variance_indices": {
+        "view_heading_deg": {
+          "first_order": 0.04125046651006568,
+          "total_order": 0.5721938047463281
+        },
+        "eye_height_m": {
+          "first_order": 0.00019758073368311875,
+          "total_order": 0.037935500867159876
+        },
+        "hour": {
+          "first_order": 0.07380738073807382,
+          "total_order": 0.6912691269126912
+        },
+        "cloud_cover": {
+          "first_order": 0.0010976707426840304,
+          "total_order": 0.08430111303813306
+        },
+        "month": {
+          "first_order": 0.036903690369036915,
+          "total_order": 0.5184518451845183
+        },
+        "blind_coverage": {
+          "first_order": 0.036903690369036915,
+          "total_order": 0.5184518451845183
+        },
+        "action_spectrum": {
+          "first_order": 2.1953414853681733e-05,
+          "total_order": 0.012645166955719957
+        }
+      },
+      "sum_first_order": 0.19018243287743417,
+      "declaration": {
+        "declared": [
+          "view_heading_deg",
+          "hour",
+          "cloud_cover",
+          "month",
+          "blind_coverage"
+        ],
+        "cells": 288,
+        "weighted_residual": 0.0026041666666666665,
+        "worst_cell_minority_share": 0.5,
+        "mixed_cells": 2
+      },
+      "smallest_declaration_meeting_tolerance": {
+        "tolerance": 0.01,
+        "size": 4,
+        "n_subsets": 1,
+        "subsets": [
+          [
+            "view_heading_deg",
+            "hour",
+            "month",
+            "blind_coverage"
+          ]
+        ]
+      }
+    },
+    "200.0": {
+      "threshold": 200.0,
+      "pass_fraction": 0.9522569444444444,
+      "minority_share": 0.04774305555555558,
+      "pairwise_disagreement": 0.09092731240354943,
+      "variance_indices": {
+        "view_heading_deg": {
+          "first_order": 0.031142786110880935,
+          "total_order": 0.43198806662799366
+        },
+        "eye_height_m": {
+          "first_order": 0.00014916715007872922,
+          "total_order": 0.028640092815115602
+        },
+        "hour": {
+          "first_order": 0.1002734731084776,
+          "total_order": 0.700091157702826
+        },
+        "cloud_cover": {
+          "first_order": 0.0008287063893262662,
+          "total_order": 0.0636446507002569
+        },
+        "month": {
+          "first_order": 0.050136736554238885,
+          "total_order": 0.5250683682771193
+        },
+        "blind_coverage": {
+          "first_order": 0.050136736554238885,
+          "total_order": 0.5250683682771193
+        },
+        "action_spectrum": {
+          "first_order": 1.6574127786526177e-05,
+          "total_order": 0.009546697605038535
+        }
+      },
+      "sum_first_order": 0.23268417999502783,
+      "declaration": {
+        "declared": [
+          "view_heading_deg",
+          "hour",
+          "cloud_cover",
+          "month",
+          "blind_coverage"
+        ],
+        "cells": 288,
+        "weighted_residual": 0.0026041666666666665,
+        "worst_cell_minority_share": 0.5,
+        "mixed_cells": 2
+      },
+      "smallest_declaration_meeting_tolerance": {
+        "tolerance": 0.01,
+        "size": 4,
+        "n_subsets": 1,
+        "subsets": [
+          [
+            "view_heading_deg",
+            "hour",
+            "month",
+            "blind_coverage"
+          ]
+        ]
+      }
+    },
+    "250.0": {
+      "threshold": 250.0,
+      "pass_fraction": 0.8784722222222222,
+      "minority_share": 0.12152777777777779,
+      "pairwise_disagreement": 0.2135175540123457,
+      "variance_indices": {
+        "view_heading_deg": {
+          "first_order": 0.10062111801242232,
+          "total_order": 0.5285149632975721
+        },
+        "eye_height_m": {
+          "first_order": 0.00025409373235460556,
+          "total_order": 0.024392998306041785
+        },
+        "hour": {
+          "first_order": 0.17084980237154154,
+          "total_order": 0.6450592885375498
+        },
+        "cloud_cover": {
+          "first_order": 0.0070016939582156915,
+          "total_order": 0.21682665160926035
+        },
+        "month": {
+          "first_order": 0.04980237154150194,
+          "total_order": 0.34150197628458506
+        },
+        "blind_coverage": {
+          "first_order": 0.062365894974590615,
+          "total_order": 0.3821569734613213
+        },
+        "action_spectrum": {
+          "first_order": 2.8232636928288906e-05,
+          "total_order": 0.008130999435347262
+        }
+      },
+      "sum_first_order": 0.390923207227555,
+      "declaration": {
+        "declared": [
+          "view_heading_deg",
+          "hour",
+          "cloud_cover",
+          "month",
+          "blind_coverage"
+        ],
+        "cells": 288,
+        "weighted_residual": 0.005208333333333333,
+        "worst_cell_minority_share": 0.5,
+        "mixed_cells": 4
+      },
+      "smallest_declaration_meeting_tolerance": {
+        "tolerance": 0.01,
+        "size": 5,
+        "n_subsets": 1,
+        "subsets": [
+          [
+            "view_heading_deg",
+            "hour",
+            "cloud_cover",
+            "month",
+            "blind_coverage"
+          ]
+        ]
+      }
+    },
+    "300.0": {
+      "threshold": 300.0,
+      "pass_fraction": 0.828125,
+      "minority_share": 0.171875,
+      "pairwise_disagreement": 0.28466796875,
+      "variance_indices": {
+        "view_heading_deg": {
+          "first_order": 0.11585456239544291,
+          "total_order": 0.48027444253859347
+        },
+        "eye_height_m": {
+          "first_order": 2.1176121805053828e-05,
+          "total_order": 0.018296169239565466
+        },
+        "hour": {
+          "first_order": 0.21434470491074267,
+          "total_order": 0.6423988310780766
+        },
+        "cloud_cover": {
+          "first_order": 0.003938758655739784,
+          "total_order": 0.08944793850454229
+        },
+        "month": {
+          "first_order": 0.08404802744425385,
+          "total_order": 0.38421955403087477
+        },
+        "blind_coverage": {
+          "first_order": 0.06880121974461602,
+          "total_order": 0.34762721555174386
+        },
+        "action_spectrum": {
+          "first_order": 0.0,
+          "total_order": 0.0
+        }
+      },
+      "sum_first_order": 0.4870084492726003,
+      "declaration": {
+        "declared": [
+          "view_heading_deg",
+          "hour",
+          "cloud_cover",
+          "month",
+          "blind_coverage"
+        ],
+        "cells": 288,
+        "weighted_residual": 0.005208333333333333,
+        "worst_cell_minority_share": 0.5,
+        "mixed_cells": 3
+      },
+      "smallest_declaration_meeting_tolerance": {
+        "tolerance": 0.01,
+        "size": 5,
+        "n_subsets": 1,
+        "subsets": [
+          [
+            "view_heading_deg",
+            "hour",
+            "cloud_cover",
+            "month",
+            "blind_coverage"
+          ]
+        ]
+      }
+    },
+    "500.0": {
+      "threshold": 500.0,
+      "pass_fraction": 0.6354166666666666,
+      "minority_share": 0.36458333333333337,
+      "pairwise_disagreement": 0.4633246527777778,
+      "variance_indices": {
+        "view_heading_deg": {
+          "first_order": 0.19063231850117093,
+          "total_order": 0.5058548009367682
+        },
+        "eye_height_m": {
+          "first_order": 1.3010668748373573e-05,
+          "total_order": 0.01873536299765808
+        },
+        "hour": {
+          "first_order": 0.26106557377049183,
+          "total_order": 0.5770491803278689
+        },
+        "cloud_cover": {
+          "first_order": 0.008840749414519905,
+          "total_order": 0.11990632318501171
+        },
+        "month": {
+          "first_order": 0.07514962269060634,
+          "total_order": 0.2847775175644028
+        },
+        "blind_coverage": {
+          "first_order": 0.08963049700754616,
+          "total_order": 0.3110070257611241
+        },
+        "action_spectrum": {
+          "first_order": 5.204267499349429e-05,
+          "total_order": 0.007494145199063231
+        }
+      },
+      "sum_first_order": 0.625383814728077,
+      "declaration": {
+        "declared": [
+          "view_heading_deg",
+          "hour",
+          "cloud_cover",
+          "month",
+          "blind_coverage"
+        ],
+        "cells": 288,
+        "weighted_residual": 0.008680555555555556,
+        "worst_cell_minority_share": 0.5,
+        "mixed_cells": 7
+      },
+      "smallest_declaration_meeting_tolerance": {
+        "tolerance": 0.01,
+        "size": 5,
+        "n_subsets": 1,
+        "subsets": [
+          [
+            "view_heading_deg",
+            "hour",
+            "cloud_cover",
+            "month",
+            "blind_coverage"
+          ]
+        ]
+      }
+    }
+  },
+  "input_file": "example_static_grid.csv"
+}

@@ -1,0 +1,120 @@
+{
+  "n_cases": 144,
+  "factors": [
+    "view_heading_deg",
+    "hour",
+    "cloud",
+    "month"
+  ],
+  "tolerance": 0.01,
+  "by_threshold": {
+    "150": {
+      "medi_model": {
+        "minority_share": 0.0,
+        "pairwise_disagreement": 0.0,
+        "smallest_declaration_size": 0,
+        "smallest_declaration": []
+      },
+      "medi_radiance_scaled": {
+        "minority_share": 0.00694444444444442,
+        "pairwise_disagreement": 0.01379243827160489,
+        "smallest_declaration_size": 0,
+        "smallest_declaration": []
+      },
+      "labels_changed": 1
+    },
+    "200": {
+      "medi_model": {
+        "minority_share": 0.0,
+        "pairwise_disagreement": 0.0,
+        "smallest_declaration_size": 0,
+        "smallest_declaration": []
+      },
+      "medi_radiance_scaled": {
+        "minority_share": 0.02777777777777779,
+        "pairwise_disagreement": 0.05401234567901237,
+        "smallest_declaration_size": 4,
+        "smallest_declaration": [
+          "view_heading_deg",
+          "hour",
+          "cloud",
+          "month"
+        ]
+      },
+      "labels_changed": 4
+    },
+    "250": {
+      "medi_model": {
+        "minority_share": 0.04166666666666663,
+        "pairwise_disagreement": 0.07986111111111105,
+        "smallest_declaration_size": 4,
+        "smallest_declaration": [
+          "view_heading_deg",
+          "hour",
+          "cloud",
+          "month"
+        ]
+      },
+      "medi_radiance_scaled": {
+        "minority_share": 0.04861111111111116,
+        "pairwise_disagreement": 0.09249614197530873,
+        "smallest_declaration_size": 4,
+        "smallest_declaration": [
+          "view_heading_deg",
+          "hour",
+          "cloud",
+          "month"
+        ]
+      },
+      "labels_changed": 1
+    },
+    "300": {
+      "medi_model": {
+        "minority_share": 0.06944444444444442,
+        "pairwise_disagreement": 0.1292438271604938,
+        "smallest_declaration_size": 3,
+        "smallest_declaration": [
+          "view_heading_deg",
+          "hour",
+          "month"
+        ]
+      },
+      "medi_radiance_scaled": {
+        "minority_share": 0.06944444444444442,
+        "pairwise_disagreement": 0.1292438271604938,
+        "smallest_declaration_size": 3,
+        "smallest_declaration": [
+          "view_heading_deg",
+          "hour",
+          "month"
+        ]
+      },
+      "labels_changed": 2
+    },
+    "500": {
+      "medi_model": {
+        "minority_share": 0.22916666666666663,
+        "pairwise_disagreement": 0.35329861111111105,
+        "smallest_declaration_size": 4,
+        "smallest_declaration": [
+          "view_heading_deg",
+          "hour",
+          "cloud",
+          "month"
+        ]
+      },
+      "medi_radiance_scaled": {
+        "minority_share": 0.2569444444444444,
+        "pairwise_disagreement": 0.38184799382716045,
+        "smallest_declaration_size": 4,
+        "smallest_declaration": [
+          "view_heading_deg",
+          "hour",
+          "cloud",
+          "month"
+        ]
+      },
+      "labels_changed": 8
+    }
+  }
+}

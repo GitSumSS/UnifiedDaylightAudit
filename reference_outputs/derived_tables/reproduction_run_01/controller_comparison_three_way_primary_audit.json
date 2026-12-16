@@ -1,0 +1,221 @@
+{
+  "decision_type": "three_way_categorical_controller_comparison",
+  "category_rule": {
+    "positive_delta": "circadian_aware_higher",
+    "negative_delta": "glare_or_solar_higher",
+    "absolute_delta_at_most_tie_epsilon": "tie",
+    "tie_epsilon_lx": 1e-09
+  },
+  "n_specifications": 48,
+  "category_counts": {
+    "circadian_aware_higher": 24,
+    "tie": 24
+  },
+  "category_proportions": {
+    "circadian_aware_higher": 0.5,
+    "tie": 0.5
+  },
+  "modal_category_disagreement": 0.5,
+  "pairwise_category_disagreement": 0.5,
+  "category_entropy_bits": 1.0,
+  "minimum_declaration_set": {
+    "set": [
+      "desk_depth_m"
+    ],
+    "residual_disagreement": 0.0,
+    "max_cell_residual": 0.0,
+    "mixed_cells": 0,
+    "n_cells": 2,
+    "search": "exhaustive",
+    "tolerance": 0.01
+  },
+  "sufficiency_curve": [
+    {
+      "n_declared": 0,
+      "declared_set": [],
+      "residual_disagreement": 0.5,
+      "max_cell_residual": 0.5,
+      "mixed_cells": 1,
+      "n_cells": 1
+    },
+    {
+      "n_declared": 1,
+      "declared_set": [
+        "desk_depth_m"
+      ],
+      "residual_disagreement": 0.0,
+      "max_cell_residual": 0.0,
+      "mixed_cells": 0,
+      "n_cells": 2
+    },
+    {
+      "n_declared": 2,
+      "declared_set": [
+        "desk_depth_m",
+        "cloud_profile"
+      ],
+      "residual_disagreement": 0.0,
+      "max_cell_residual": 0.0,
+      "mixed_cells": 0,
+      "n_cells": 6
+    },
+    {
+      "n_declared": 3,
+      "declared_set": [
+        "desk_depth_m",
+        "cloud_profile",
+        "n_directions"
+      ],
+      "residual_disagreement": 0.0,
+      "max_cell_residual": 0.0,
+      "mixed_cells": 0,
+      "n_cells": 12
+    },
+    {
+      "n_declared": 4,
+      "declared_set": [
+        "desk_depth_m",
+        "view_case",
+        "cloud_profile",
+        "n_directions"
+      ],
+      "residual_disagreement": 0.0,
+      "max_cell_residual": 0.0,
+      "mixed_cells": 0,
+      "n_cells": 24
+    },
+    {
+      "n_declared": 5,
+      "declared_set": [
+        "orientation_deg",
+        "desk_depth_m",
+        "view_case",
+        "cloud_profile",
+        "n_directions"
+      ],
+      "residual_disagreement": 0.0,
+      "max_cell_residual": 0.0,
+      "mixed_cells": 0,
+      "n_cells": 48
+    }
+  ],
+  "factor_summary": [
+    {
+      "factor": "orientation_deg",
+      "by_level": {
+        "270": {
+          "n": 24,
+          "proportions": {
+            "circadian_aware_higher": 0.5,
+            "tie": 0.5
+          },
+          "modal_disagreement": 0.5
+        },
+        "90": {
+          "n": 24,
+          "proportions": {
+            "circadian_aware_higher": 0.5,
+            "tie": 0.5
+          },
+          "modal_disagreement": 0.5
+        }
+      },
+      "level_modal_disagreement_range": 0.0
+    },
+    {
+      "factor": "desk_depth_m",
+      "by_level": {
+        "2.5": {
+          "n": 24,
+          "proportions": {
+            "circadian_aware_higher": 1.0
+          },
+          "modal_disagreement": 0.0
+        },
+        "6.5": {
+          "n": 24,
+          "proportions": {
+            "tie": 1.0
+          },
+          "modal_disagreement": 0.0
+        }
+      },
+      "level_modal_disagreement_range": 0.0
+    },
+    {
+      "factor": "view_case",
+      "by_level": {
+        "back-wall-facing": {
+          "n": 24,
+          "proportions": {
+            "circadian_aware_higher": 0.5,
+            "tie": 0.5
+          },
+          "modal_disagreement": 0.5
+        },
+        "window-facing": {
+          "n": 24,
+          "proportions": {
+            "circadian_aware_higher": 0.5,
+            "tie": 0.5
+          },
+          "modal_disagreement": 0.5
+        }
+      },
+      "level_modal_disagreement_range": 0.0
+    },
+    {
+      "factor": "cloud_profile",
+      "by_level": {
+        "seasonal": {
+          "n": 16,
+          "proportions": {
+            "circadian_aware_higher": 0.5,
+            "tie": 0.5
+          },
+          "modal_disagreement": 0.5
+        },
+        "uniform_moderate": {
+          "n": 16,
+          "proportions": {
+            "circadian_aware_higher": 0.5,
+            "tie": 0.5
+          },
+          "modal_disagreement": 0.5
+        },
+        "uniform_overcast": {
+          "n": 16,
+          "proportions": {
+            "circadian_aware_higher": 0.5,
+            "tie": 0.5
+          },
+          "modal_disagreement": 0.5
+        }
+      },
+      "level_modal_disagreement_range": 0.0
+    },
+    {
+      "factor": "n_directions",
+      "by_level": {
+        "128": {
+          "n": 24,
+          "proportions": {
+            "circadian_aware_higher": 0.5,
+            "tie": 0.5
+          },
+          "modal_disagreement": 0.5
+        },
+        "256": {
+          "n": 24,
+          "proportions": {
+            "circadian_aware_higher": 0.5,
+            "tie": 0.5
+          },
+          "modal_disagreement": 0.5
+        }
+      },
+      "level_modal_disagreement_range": 0.0
+    }
+  ],
+  "interpretation_note": "This three-way audit retains ties separately; it must not be described as a binary rank-reversal rate."
+}

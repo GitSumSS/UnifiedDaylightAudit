@@ -1,0 +1,95 @@
+{
+  "name": "250 lx melanopic threshold test",
+  "n_factors": 7,
+  "n_free": 7,
+  "n_undeclared": 7,
+  "grid_size": 1152,
+  "undeclared_grid_size": 1152,
+  "factors": [
+    {
+      "name": "view_heading_deg",
+      "levels": [
+        "0",
+        "45",
+        "90",
+        "135",
+        "180",
+        "225",
+        "270",
+        "315"
+      ],
+      "n_levels": 8,
+      "declared": false,
+      "domain": "geometry",
+      "justification": "This experimental grid varies the evaluated vertical direction using eight cardinal and intercardinal headings. These are uniformly weighted experimental alternatives."
+    },
+    {
+      "name": "eye_height_m",
+      "levels": [
+        "1.2",
+        "1.5"
+      ],
+      "n_levels": 2,
+      "declared": false,
+      "domain": "geometry",
+      "justification": "Two illustrative eye heights represent seated and elevated eyes; neither is claimed to be required by a certification protocol."
+    },
+    {
+      "name": "hour",
+      "levels": [
+        "9.0",
+        "11.0",
+        "13.0"
+      ],
+      "n_levels": 3,
+      "declared": false,
+      "domain": "sampling",
+      "justification": "Three assumed daytime assessment hours span the morning and early afternoon."
+    },
+    {
+      "name": "cloud_cover",
+      "levels": [
+        "0.15",
+        "0.5",
+        "0.85"
+      ],
+      "n_levels": 3,
+      "declared": false,
+      "domain": "sampling",
+      "justification": "Three assumed cloud fractions describe contrasting sky condition."
+    },
+    {
+      "name": "month",
+      "levels": [
+        "1",
+        "7"
+      ],
+      "n_levels": 2,
+      "declared": false,
+      "domain": "sampling",
+      "justification": "January and July scenarios in Dhaka. Month is varied as an experimental factor."
+    },
+    {
+      "name": "blind_coverage",
+      "levels": [
+        "0.0",
+        "0.5"
+      ],
+      "n_levels": 2,
+      "declared": false,
+      "domain": "operation",
+      "justification": "Whether the occupant's blinds were up or half down at the moment of measurement. These are modelled operational alternatives."
+    },
+    {
+      "name": "action_spectrum",
+      "levels": [
+        "cie_s026",
+        "analytic"
+      ],
+      "n_levels": 2,
+      "declared": false,
+      "domain": "metrology",
+      "justification": "Official CIE S 026 melanopic calibration versus the legacy analytic approximation used by the original testbed. The physical simulation itself remains on the official CIE/ASTM baseline."
+    }
+  ]
+}

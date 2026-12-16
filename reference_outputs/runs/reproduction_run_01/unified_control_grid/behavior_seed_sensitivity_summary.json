@@ -1,0 +1,19 @@
+{
+  "n_seed_level_paired_comparisons": 240,
+  "behavior_seed_ids": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "category_counts": {
+    "circadian_aware_higher": 118,
+    "tie": 122
+  },
+  "mean_delta_medi_lx": 57.18514651653849,
+  "sd_delta_medi_lx": 117.4140891726966,
+  "min_delta_medi_lx": 0.0,
+  "max_delta_medi_lx": 553.2145378988685,
+  "interpretation": "Seed-level matched comparisons are stochastic replicates. They are not independent physical scenarios and are not counted as declaration factors."
+}

@@ -1,0 +1,25 @@
+{
+  "reference_dir": "source/reference_data",
+  "official_action_spectra": true,
+  "official_solar_spectrum": true,
+  "official_daylight_components": false,
+  "cie_photopic_md5": "f389958555461a7d9a7562145e8ca9c0",
+  "cie_aopic_md5": "f1ddfef144176812c3cb9d8fba1f3141",
+  "astm_e490_nm_sha256": "15e94b52340dc13c5acfb97023fe193b695588e4513e0620f658126fb3802688",
+  "model_grid_nm": {
+    "start": 380.0,
+    "stop": 780.0,
+    "step": 5.0
+  },
+  "photopic_peak_nm": 555.0,
+  "melanopic_peak_nm": 490.0,
+  "k_mel_v_d65_derived_W_per_lm": 0.0013264190212874294,
+  "k_mel_v_d65_official_W_per_lm": 0.0013262,
+  "k_mel_deviation_pct": 0.0165149515479846,
+  "der_d65_numerical": 1.00016514951548,
+  "spectral_provenance": {
+    "official_action_spectra": true,
+    "official_daylight_components": false,
+    "official_solar_spectrum": true
+  }
+}

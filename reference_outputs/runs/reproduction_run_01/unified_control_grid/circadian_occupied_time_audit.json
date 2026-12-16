@@ -1,0 +1,159 @@
+{
+  "metric": "Circadian-aware seed-averaged occupied-time fraction at or above 250 lx",
+  "units": "fraction of occupied half-hour steps",
+  "decision": {
+    "type": "threshold",
+    "value": 0.95,
+    "kind": "ge",
+    "label": "At least 95% of occupied steps at or above 250 lx (exploratory)"
+  },
+  "mode": "full_factorial",
+  "n_specifications": 48,
+  "n_undeclared_factors": 5,
+  "envelope": {
+    "min": 0.7666666666666666,
+    "p05": 0.8,
+    "median": 0.9666666666666666,
+    "mean": 0.9354166666666668,
+    "p95": 0.9666666666666666,
+    "max": 0.9666666666666666,
+    "spread": 0.19999999999999996,
+    "ratio_max_min": 1.2608695652173914,
+    "crosses_zero": false,
+    "spread_pct_of_median": 20.68965517241379,
+    "n": 48
+  },
+  "pass_rate": 0.5833333333333334,
+  "pairwise_disagreement": 0.4861111111111111,
+  "comparison_outcomes": null,
+  "flip_rate": 0.41666666666666663,
+  "decision_entropy_bits": 0.9798687566511528,
+  "determinate": false,
+  "attribution_value": {
+    "view_case": 0.3275109170305645,
+    "orientation_deg": 0.13601811418405144,
+    "desk_depth_m": 0.11790393013100432,
+    "cloud_profile": 0.012615235322659032,
+    "n_directions": 0.00016173378618793363
+  },
+  "attribution_decision": {
+    "view_case": 0.7142857142857142,
+    "orientation_deg": 0.028571428571428557,
+    "desk_depth_m": 0.028571428571428557,
+    "cloud_profile": 0.014285714285714284,
+    "n_directions": 0.0
+  },
+  "decision_flip_by_factor": {
+    "view_case": 0.8333333333333334,
+    "orientation_deg": 0.16666666666666663,
+    "desk_depth_m": 0.16666666666666663,
+    "cloud_profile": 0.125,
+    "n_directions": 0.0
+  },
+  "minimum_declaration_set": {
+    "set": [
+      "orientation_deg",
+      "desk_depth_m",
+      "view_case",
+      "cloud_profile"
+    ],
+    "residual_flip_rate": 0.0,
+    "search": "exhaustive",
+    "baseline_flip_rate": 0.41666666666666663,
+    "tolerance": 0.01,
+    "max_cell_residual": 0.0,
+    "mixed_cells": 0,
+    "n_cells": 24
+  },
+  "profile": {
+    "top_factor": "view_case",
+    "top_factor_share": 0.5511703864997268,
+    "herfindahl": 0.39600849767777657,
+    "shape": "mixed",
+    "declarations_to_determinacy": 4,
+    "n_undeclared_factors": 5
+  },
+  "sufficiency_curve": [
+    {
+      "declared": [],
+      "n": 0,
+      "residual_flip_rate": 0.41666666666666663,
+      "search": "exhaustive_best_subset",
+      "max_cell_residual": 0.41666666666666663,
+      "mixed_cells": 1,
+      "n_cells": 1
+    },
+    {
+      "declared": [
+        "view_case"
+      ],
+      "n": 1,
+      "residual_flip_rate": 0.08333333333333333,
+      "search": "exhaustive_best_subset",
+      "max_cell_residual": 0.16666666666666666,
+      "mixed_cells": 1,
+      "n_cells": 2
+    },
+    {
+      "declared": [
+        "desk_depth_m",
+        "view_case"
+      ],
+      "n": 2,
+      "residual_flip_rate": 0.08333333333333333,
+      "search": "exhaustive_best_subset",
+      "max_cell_residual": 0.3333333333333333,
+      "mixed_cells": 1,
+      "n_cells": 4
+    },
+    {
+      "declared": [
+        "orientation_deg",
+        "desk_depth_m",
+        "view_case"
+      ],
+      "n": 3,
+      "residual_flip_rate": 0.041666666666666664,
+      "search": "exhaustive_best_subset",
+      "max_cell_residual": 0.33333333333333337,
+      "mixed_cells": 1,
+      "n_cells": 8
+    },
+    {
+      "declared": [
+        "orientation_deg",
+        "desk_depth_m",
+        "view_case",
+        "cloud_profile"
+      ],
+      "n": 4,
+      "residual_flip_rate": 0.0,
+      "search": "exhaustive_best_subset",
+      "max_cell_residual": 0.0,
+      "mixed_cells": 0,
+      "n_cells": 24
+    },
+    {
+      "declared": [
+        "orientation_deg",
+        "desk_depth_m",
+        "view_case",
+        "cloud_profile",
+        "n_directions"
+      ],
+      "n": 5,
+      "residual_flip_rate": 0.0,
+      "search": "exhaustive_best_subset",
+      "max_cell_residual": 0.0,
+      "mixed_cells": 0,
+      "n_cells": 48
+    }
+  ],
+  "counters": {
+    "specifications_evaluated": 48,
+    "evaluation_failures": 0,
+    "grid_size": 48,
+    "undeclared_grid_size": 48
+  },
+  "wall_clock_s": 0.0
+}

@@ -1,0 +1,113 @@
+{
+  "rungs": [
+    128,
+    256,
+    512,
+    1024
+  ],
+  "n_scenarios": 24,
+  "convergence_rule": "change between the last two rungs <= max(5% of the last value, 1 lx) and unchanged category",
+  "mean_contrast_lx": {
+    "128": 53.758861025824054,
+    "256": 60.61143200725294,
+    "512": 45.412193152420485,
+    "1024": 45.4382664171716
+  },
+  "near_window_mean_contrast_lx": {
+    "128": 107.51772205164811,
+    "256": 121.22286401450587,
+    "512": 90.82438630484097,
+    "1024": 90.8765328343432
+  },
+  "deep_desk_mean_contrast_lx": {
+    "128": 0.0,
+    "256": 0.0,
+    "512": 0.0,
+    "1024": 0.0
+  },
+  "categories": {
+    "128": {
+      "higher": 12,
+      "tie": 12,
+      "lower": 0
+    },
+    "256": {
+      "higher": 12,
+      "tie": 12,
+      "lower": 0
+    },
+    "512": {
+      "higher": 12,
+      "tie": 12,
+      "lower": 0
+    },
+    "1024": {
+      "higher": 12,
+      "tie": 12,
+      "lower": 0
+    }
+  },
+  "successive_rung_changes_lx": {
+    "128->256": {
+      "mean": 17.72631661419574,
+      "median": 0.007789845790853178,
+      "max": 175.07316094099974
+    },
+    "256->512": {
+      "mean": 22.121181956447945,
+      "median": 0.031022149685895783,
+      "max": 209.80852204868802
+    },
+    "512->1024": {
+      "mean": 1.9251879100584783,
+      "median": 0.04615515862496977,
+      "max": 17.20164657574992
+    }
+  },
+  "converged_scenarios": {
+    "128->256": 18,
+    "256->512": 16,
+    "512->1024": 21
+  },
+  "largest_change_128_to_256": {
+    "scenario": {
+      "orientation_deg": 270,
+      "desk_depth_m": 2.5,
+      "view_case": "window-facing",
+      "cloud_profile": "uniform_overcast"
+    },
+    "change_lx": 175.07316094099974,
+    "trajectory_lx": {
+      "128": 47.576717337203036,
+      "256": 222.64987827820278,
+      "512": 46.95970513382258,
+      "1024": 43.6774597970375
+    }
+  },
+  "designed_grid_mean_contrast_lx": 57.185146516538495,
+  "designed_grid_near_window_mean_contrast_lx": 114.37029303307699,
+  "nestedness": [
+    {
+      "n_small": 128,
+      "n_large": 256,
+      "max_distance_to_larger_set": 0.13876032989969217,
+      "nested": false
+    },
+    {
+      "n_small": 256,
+      "n_large": 512,
+      "max_distance_to_larger_set": 0.10537894547993706,
+      "nested": false
+    },
+    {
+      "n_small": 512,
+      "n_large": 1024,
+      "max_distance_to_larger_set": 0.07354473901069986,
+      "nested": false
+    }
+  ],
+  "cross_check_against_core_run": {
+    "rows": 48,
+    "max_abs_difference_lx": 0.0
+  }
+}

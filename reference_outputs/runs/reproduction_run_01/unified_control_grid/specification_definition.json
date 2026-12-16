@@ -1,0 +1,66 @@
+{
+  "name": "Dynamic shading-control scenario and numerical-resolution grid",
+  "n_factors": 5,
+  "n_free": 5,
+  "n_undeclared": 5,
+  "grid_size": 48,
+  "undeclared_grid_size": 48,
+  "factors": [
+    {
+      "name": "orientation_deg",
+      "levels": [
+        "90",
+        "270"
+      ],
+      "n_levels": 2,
+      "declared": false,
+      "domain": "physical_scenario",
+      "justification": "East- and west-facing fa\u00e7ade scenarios within the declared office model."
+    },
+    {
+      "name": "desk_depth_m",
+      "levels": [
+        "2.5",
+        "6.5"
+      ],
+      "n_levels": 2,
+      "declared": false,
+      "domain": "physical_scenario",
+      "justification": "Near-window and deeper desk positions used as explicit geometry scenarios."
+    },
+    {
+      "name": "view_case",
+      "levels": [
+        "window-facing",
+        "back-wall-facing"
+      ],
+      "n_levels": 2,
+      "declared": false,
+      "domain": "view_scenario",
+      "justification": "Two explicit world-heading cases; heading is resolved relative to fa\u00e7ade orientation."
+    },
+    {
+      "name": "cloud_profile",
+      "levels": [
+        "seasonal",
+        "uniform_moderate",
+        "uniform_overcast"
+      ],
+      "n_levels": 3,
+      "declared": false,
+      "domain": "environment_scenario",
+      "justification": "Three declared cloud profiles: Jan/Jul seasonal contrast, or equal moderate/overcast fractions on both dates."
+    },
+    {
+      "name": "n_directions",
+      "levels": [
+        "128",
+        "256"
+      ],
+      "n_levels": 2,
+      "declared": false,
+      "domain": "numerical_method",
+      "justification": "Two directional quadrature resolutions; paired as a numerical-method sensitivity comparison."
+    }
+  ]
+}

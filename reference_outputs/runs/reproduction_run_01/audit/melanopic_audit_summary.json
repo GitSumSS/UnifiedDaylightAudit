@@ -1,0 +1,199 @@
+{
+  "metric": "melanopic EDI at the eye",
+  "units": "lx melanopic EDI",
+  "decision": {
+    "type": "threshold",
+    "value": 250.0,
+    "kind": "ge",
+    "label": "Exploratory 250 lx melanopic EDI threshold"
+  },
+  "mode": "full_factorial",
+  "n_specifications": 1152,
+  "n_undeclared_factors": 7,
+  "envelope": {
+    "min": 109.95453089953939,
+    "p05": 210.39549256802718,
+    "median": 652.218602654011,
+    "mean": 813.6372906902725,
+    "p95": 2018.4736310383464,
+    "max": 3648.5209657122755,
+    "spread": 3538.566434812736,
+    "ratio_max_min": 33.182088412943784,
+    "crosses_zero": false,
+    "spread_pct_of_median": 542.5430094164112,
+    "n": 1152
+  },
+  "pass_rate": 0.8784722222222222,
+  "pairwise_disagreement": 0.2135175540123457,
+  "comparison_outcomes": null,
+  "flip_rate": 0.12152777777777779,
+  "decision_entropy_bits": 0.5337365292522628,
+  "determinate": false,
+  "attribution_value": {
+    "view_heading_deg": 0.24112764868406902,
+    "hour": 0.23629992056317883,
+    "blind_coverage": 0.22251451678842982,
+    "month": 0.10555874980054734,
+    "cloud_cover": 0.036140382231011854,
+    "eye_height_m": 0.0006892152063967788,
+    "action_spectrum": 4.793131597885627e-05
+  },
+  "attribution_decision": {
+    "hour": 0.17084980237154154,
+    "view_heading_deg": 0.10062111801242232,
+    "blind_coverage": 0.062365894974590615,
+    "month": 0.04980237154150194,
+    "cloud_cover": 0.0070016939582156915,
+    "eye_height_m": 0.00025409373235460556,
+    "action_spectrum": 2.8232636928288906e-05
+  },
+  "decision_flip_by_factor": {
+    "hour": 0.30989583333333337,
+    "view_heading_deg": 0.26388888888888884,
+    "blind_coverage": 0.16319444444444442,
+    "month": 0.14583333333333326,
+    "cloud_cover": 0.0625,
+    "eye_height_m": 0.01041666666666674,
+    "action_spectrum": 0.00347222222222221
+  },
+  "minimum_declaration_set": {
+    "set": [
+      "view_heading_deg",
+      "hour",
+      "cloud_cover",
+      "month",
+      "blind_coverage"
+    ],
+    "residual_flip_rate": 0.005208333333333333,
+    "search": "exhaustive",
+    "baseline_flip_rate": 0.12152777777777779,
+    "tolerance": 0.01,
+    "max_cell_residual": 0.5,
+    "mixed_cells": 4,
+    "n_cells": 288
+  },
+  "profile": {
+    "top_factor": "view_heading_deg",
+    "top_factor_share": 0.2862462508774675,
+    "herfindahl": 0.24794508907822163,
+    "shape": "distributed",
+    "declarations_to_determinacy": 5,
+    "n_undeclared_factors": 7
+  },
+  "sufficiency_curve": [
+    {
+      "declared": [],
+      "n": 0,
+      "residual_flip_rate": 0.12152777777777779,
+      "search": "exhaustive_best_subset",
+      "max_cell_residual": 0.12152777777777779,
+      "mixed_cells": 1,
+      "n_cells": 1
+    },
+    {
+      "declared": [
+        "action_spectrum"
+      ],
+      "n": 1,
+      "residual_flip_rate": 0.12152777777777773,
+      "search": "exhaustive_best_subset",
+      "max_cell_residual": 0.12326388888888884,
+      "mixed_cells": 2,
+      "n_cells": 2
+    },
+    {
+      "declared": [
+        "view_heading_deg",
+        "hour"
+      ],
+      "n": 2,
+      "residual_flip_rate": 0.0954861111111111,
+      "search": "exhaustive_best_subset",
+      "max_cell_residual": 0.4375,
+      "mixed_cells": 10,
+      "n_cells": 24
+    },
+    {
+      "declared": [
+        "view_heading_deg",
+        "hour",
+        "blind_coverage"
+      ],
+      "n": 3,
+      "residual_flip_rate": 0.07291666666666667,
+      "search": "exhaustive_best_subset",
+      "max_cell_residual": 0.5,
+      "mixed_cells": 13,
+      "n_cells": 48
+    },
+    {
+      "declared": [
+        "view_heading_deg",
+        "hour",
+        "month",
+        "blind_coverage"
+      ],
+      "n": 4,
+      "residual_flip_rate": 0.036458333333333336,
+      "search": "exhaustive_best_subset",
+      "max_cell_residual": 0.4166666666666667,
+      "mixed_cells": 11,
+      "n_cells": 96
+    },
+    {
+      "declared": [
+        "view_heading_deg",
+        "hour",
+        "cloud_cover",
+        "month",
+        "blind_coverage"
+      ],
+      "n": 5,
+      "residual_flip_rate": 0.005208333333333333,
+      "search": "exhaustive_best_subset",
+      "max_cell_residual": 0.5,
+      "mixed_cells": 4,
+      "n_cells": 288
+    },
+    {
+      "declared": [
+        "view_heading_deg",
+        "eye_height_m",
+        "hour",
+        "cloud_cover",
+        "month",
+        "blind_coverage"
+      ],
+      "n": 6,
+      "residual_flip_rate": 0.001736111111111111,
+      "search": "exhaustive_best_subset",
+      "max_cell_residual": 0.5,
+      "mixed_cells": 2,
+      "n_cells": 576
+    },
+    {
+      "declared": [
+        "view_heading_deg",
+        "eye_height_m",
+        "hour",
+        "cloud_cover",
+        "month",
+        "blind_coverage",
+        "action_spectrum"
+      ],
+      "n": 7,
+      "residual_flip_rate": 0.0,
+      "search": "exhaustive_best_subset",
+      "max_cell_residual": 0.0,
+      "mixed_cells": 0,
+      "n_cells": 1152
+    }
+  ],
+  "counters": {
+    "specifications_evaluated": 1152,
+    "evaluation_failures": 0,
+    "grid_size": 1152,
+    "undeclared_grid_size": 1152
+  },
+  "wall_clock_s": 0.24
+}

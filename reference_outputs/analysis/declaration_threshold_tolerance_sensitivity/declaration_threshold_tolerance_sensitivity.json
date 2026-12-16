@@ -1,0 +1,581 @@
+{
+  "input": "/mnt/data/asce_work/inspect_refs/UnifiedDaylightAudit_v0.2.9_reference_outputs/runs/reproduction_run_01/audit/melanopic_specifications.csv",
+  "n_settings": 1152,
+  "factor_order": [
+    "view_heading_deg",
+    "eye_height_m",
+    "hour",
+    "cloud_cover",
+    "month",
+    "blind_coverage",
+    "action_spectrum"
+  ],
+  "thresholds_lx": [
+    150.0,
+    200.0,
+    250.0,
+    300.0,
+    500.0
+  ],
+  "residual_tolerances_pct": [
+    0.5,
+    1.0,
+    2.0,
+    5.0
+  ],
+  "search": "exhaustive all 127 non-empty subsets plus the zero-factor subset",
+  "selection_rule": "minimum declaration size meeting tolerance; minimum weighted residual within that size; fixed factor order resolves exact ties",
+  "weighting": "uniform complete seven-factor factorial; not real-world probabilities",
+  "residual_definition": "sum over declaration cells of (cell size / total size) times the within-cell minority share",
+  "rows": [
+    {
+      "threshold_lx": 150.0,
+      "tolerance_pct": 0.5,
+      "minimum_declaration_size": 4,
+      "selected_factors": "view heading; hour; month; blind coverage",
+      "weighted_residual_pct": 0.4340277777777778,
+      "mixed_cells": 2,
+      "worst_cell": "25.0% (9/3; n=12)",
+      "max_cell_residual_pct": 25.0,
+      "selected_factor_codes": [
+        "view_heading_deg",
+        "hour",
+        "month",
+        "blind_coverage"
+      ],
+      "representative_worst_cell_detail": {
+        "key": [
+          "180",
+          "9.0",
+          "1",
+          "0.5"
+        ],
+        "n": 12,
+        "pass": 9,
+        "fail": 3,
+        "minority_share": 0.25
+      }
+    },
+    {
+      "threshold_lx": 150.0,
+      "tolerance_pct": 1.0,
+      "minimum_declaration_size": 4,
+      "selected_factors": "view heading; hour; month; blind coverage",
+      "weighted_residual_pct": 0.4340277777777778,
+      "mixed_cells": 2,
+      "worst_cell": "25.0% (9/3; n=12)",
+      "max_cell_residual_pct": 25.0,
+      "selected_factor_codes": [
+        "view_heading_deg",
+        "hour",
+        "month",
+        "blind_coverage"
+      ],
+      "representative_worst_cell_detail": {
+        "key": [
+          "180",
+          "9.0",
+          "1",
+          "0.5"
+        ],
+        "n": 12,
+        "pass": 9,
+        "fail": 3,
+        "minority_share": 0.25
+      }
+    },
+    {
+      "threshold_lx": 150.0,
+      "tolerance_pct": 2.0,
+      "minimum_declaration_size": 4,
+      "selected_factors": "view heading; hour; month; blind coverage",
+      "weighted_residual_pct": 0.4340277777777778,
+      "mixed_cells": 2,
+      "worst_cell": "25.0% (9/3; n=12)",
+      "max_cell_residual_pct": 25.0,
+      "selected_factor_codes": [
+        "view_heading_deg",
+        "hour",
+        "month",
+        "blind_coverage"
+      ],
+      "representative_worst_cell_detail": {
+        "key": [
+          "180",
+          "9.0",
+          "1",
+          "0.5"
+        ],
+        "n": 12,
+        "pass": 9,
+        "fail": 3,
+        "minority_share": 0.25
+      }
+    },
+    {
+      "threshold_lx": 150.0,
+      "tolerance_pct": 5.0,
+      "minimum_declaration_size": 0,
+      "selected_factors": "None",
+      "weighted_residual_pct": 3.5590277777777777,
+      "mixed_cells": 1,
+      "worst_cell": "3.6% (1111/41; n=1152)",
+      "max_cell_residual_pct": 3.5590277777777777,
+      "selected_factor_codes": [],
+      "representative_worst_cell_detail": {
+        "key": [],
+        "n": 1152,
+        "pass": 1111,
+        "fail": 41,
+        "minority_share": 0.035590277777777776
+      }
+    },
+    {
+      "threshold_lx": 200.0,
+      "tolerance_pct": 0.5,
+      "minimum_declaration_size": 4,
+      "selected_factors": "view heading; hour; month; blind coverage",
+      "weighted_residual_pct": 0.4340277777777778,
+      "mixed_cells": 2,
+      "worst_cell": "25.0% (3/9; n=12)",
+      "max_cell_residual_pct": 25.0,
+      "selected_factor_codes": [
+        "view_heading_deg",
+        "hour",
+        "month",
+        "blind_coverage"
+      ],
+      "representative_worst_cell_detail": {
+        "key": [
+          "180",
+          "9.0",
+          "1",
+          "0.5"
+        ],
+        "n": 12,
+        "pass": 3,
+        "fail": 9,
+        "minority_share": 0.25
+      }
+    },
+    {
+      "threshold_lx": 200.0,
+      "tolerance_pct": 1.0,
+      "minimum_declaration_size": 4,
+      "selected_factors": "view heading; hour; month; blind coverage",
+      "weighted_residual_pct": 0.4340277777777778,
+      "mixed_cells": 2,
+      "worst_cell": "25.0% (3/9; n=12)",
+      "max_cell_residual_pct": 25.0,
+      "selected_factor_codes": [
+        "view_heading_deg",
+        "hour",
+        "month",
+        "blind_coverage"
+      ],
+      "representative_worst_cell_detail": {
+        "key": [
+          "180",
+          "9.0",
+          "1",
+          "0.5"
+        ],
+        "n": 12,
+        "pass": 3,
+        "fail": 9,
+        "minority_share": 0.25
+      }
+    },
+    {
+      "threshold_lx": 200.0,
+      "tolerance_pct": 2.0,
+      "minimum_declaration_size": 4,
+      "selected_factors": "view heading; hour; month; blind coverage",
+      "weighted_residual_pct": 0.4340277777777778,
+      "mixed_cells": 2,
+      "worst_cell": "25.0% (3/9; n=12)",
+      "max_cell_residual_pct": 25.0,
+      "selected_factor_codes": [
+        "view_heading_deg",
+        "hour",
+        "month",
+        "blind_coverage"
+      ],
+      "representative_worst_cell_detail": {
+        "key": [
+          "180",
+          "9.0",
+          "1",
+          "0.5"
+        ],
+        "n": 12,
+        "pass": 3,
+        "fail": 9,
+        "minority_share": 0.25
+      }
+    },
+    {
+      "threshold_lx": 200.0,
+      "tolerance_pct": 5.0,
+      "minimum_declaration_size": 0,
+      "selected_factors": "None",
+      "weighted_residual_pct": 4.774305555555555,
+      "mixed_cells": 1,
+      "worst_cell": "4.8% (1097/55; n=1152)",
+      "max_cell_residual_pct": 4.774305555555555,
+      "selected_factor_codes": [],
+      "representative_worst_cell_detail": {
+        "key": [],
+        "n": 1152,
+        "pass": 1097,
+        "fail": 55,
+        "minority_share": 0.04774305555555555
+      }
+    },
+    {
+      "threshold_lx": 250.0,
+      "tolerance_pct": 0.5,
+      "minimum_declaration_size": 6,
+      "selected_factors": "view heading; eye height; hour; cloud fraction; month; blind coverage",
+      "weighted_residual_pct": 0.1736111111111111,
+      "mixed_cells": 2,
+      "worst_cell": "50.0% (1/1; n=2)",
+      "max_cell_residual_pct": 50.0,
+      "selected_factor_codes": [
+        "view_heading_deg",
+        "eye_height_m",
+        "hour",
+        "cloud_cover",
+        "month",
+        "blind_coverage"
+      ],
+      "representative_worst_cell_detail": {
+        "key": [
+          "45",
+          "1.2",
+          "11.0",
+          "0.5",
+          "1",
+          "0.5"
+        ],
+        "n": 2,
+        "pass": 1,
+        "fail": 1,
+        "minority_share": 0.5
+      }
+    },
+    {
+      "threshold_lx": 250.0,
+      "tolerance_pct": 1.0,
+      "minimum_declaration_size": 5,
+      "selected_factors": "view heading; hour; cloud fraction; month; blind coverage",
+      "weighted_residual_pct": 0.5208333333333333,
+      "mixed_cells": 4,
+      "worst_cell": "50.0% (2/2; n=4)",
+      "max_cell_residual_pct": 50.0,
+      "selected_factor_codes": [
+        "view_heading_deg",
+        "hour",
+        "cloud_cover",
+        "month",
+        "blind_coverage"
+      ],
+      "representative_worst_cell_detail": {
+        "key": [
+          "135",
+          "9.0",
+          "0.85",
+          "7",
+          "0.5"
+        ],
+        "n": 4,
+        "pass": 2,
+        "fail": 2,
+        "minority_share": 0.5
+      }
+    },
+    {
+      "threshold_lx": 250.0,
+      "tolerance_pct": 2.0,
+      "minimum_declaration_size": 5,
+      "selected_factors": "view heading; hour; cloud fraction; month; blind coverage",
+      "weighted_residual_pct": 0.5208333333333333,
+      "mixed_cells": 4,
+      "worst_cell": "50.0% (2/2; n=4)",
+      "max_cell_residual_pct": 50.0,
+      "selected_factor_codes": [
+        "view_heading_deg",
+        "hour",
+        "cloud_cover",
+        "month",
+        "blind_coverage"
+      ],
+      "representative_worst_cell_detail": {
+        "key": [
+          "135",
+          "9.0",
+          "0.85",
+          "7",
+          "0.5"
+        ],
+        "n": 4,
+        "pass": 2,
+        "fail": 2,
+        "minority_share": 0.5
+      }
+    },
+    {
+      "threshold_lx": 250.0,
+      "tolerance_pct": 5.0,
+      "minimum_declaration_size": 4,
+      "selected_factors": "view heading; hour; month; blind coverage",
+      "weighted_residual_pct": 3.6458333333333344,
+      "mixed_cells": 11,
+      "worst_cell": "41.7% (7/5; n=12)",
+      "max_cell_residual_pct": 41.66666666666667,
+      "selected_factor_codes": [
+        "view_heading_deg",
+        "hour",
+        "month",
+        "blind_coverage"
+      ],
+      "representative_worst_cell_detail": {
+        "key": [
+          "45",
+          "11.0",
+          "1",
+          "0.5"
+        ],
+        "n": 12,
+        "pass": 7,
+        "fail": 5,
+        "minority_share": 0.4166666666666667
+      }
+    },
+    {
+      "threshold_lx": 300.0,
+      "tolerance_pct": 0.5,
+      "minimum_declaration_size": 6,
+      "selected_factors": "view heading; eye height; hour; cloud fraction; month; blind coverage",
+      "weighted_residual_pct": 0.0,
+      "mixed_cells": 0,
+      "worst_cell": "None (no mixed cells)",
+      "max_cell_residual_pct": 0.0,
+      "selected_factor_codes": [
+        "view_heading_deg",
+        "eye_height_m",
+        "hour",
+        "cloud_cover",
+        "month",
+        "blind_coverage"
+      ],
+      "representative_worst_cell_detail": null
+    },
+    {
+      "threshold_lx": 300.0,
+      "tolerance_pct": 1.0,
+      "minimum_declaration_size": 5,
+      "selected_factors": "view heading; hour; cloud fraction; month; blind coverage",
+      "weighted_residual_pct": 0.5208333333333333,
+      "mixed_cells": 3,
+      "worst_cell": "50.0% (2/2; n=4)",
+      "max_cell_residual_pct": 50.0,
+      "selected_factor_codes": [
+        "view_heading_deg",
+        "hour",
+        "cloud_cover",
+        "month",
+        "blind_coverage"
+      ],
+      "representative_worst_cell_detail": {
+        "key": [
+          "0",
+          "11.0",
+          "0.85",
+          "1",
+          "0.5"
+        ],
+        "n": 4,
+        "pass": 2,
+        "fail": 2,
+        "minority_share": 0.5
+      }
+    },
+    {
+      "threshold_lx": 300.0,
+      "tolerance_pct": 2.0,
+      "minimum_declaration_size": 4,
+      "selected_factors": "view heading; hour; month; blind coverage",
+      "weighted_residual_pct": 1.9097222222222223,
+      "mixed_cells": 7,
+      "worst_cell": "33.3% (8/4; n=12)",
+      "max_cell_residual_pct": 33.33333333333333,
+      "selected_factor_codes": [
+        "view_heading_deg",
+        "hour",
+        "month",
+        "blind_coverage"
+      ],
+      "representative_worst_cell_detail": {
+        "key": [
+          "180",
+          "9.0",
+          "1",
+          "0.0"
+        ],
+        "n": 12,
+        "pass": 8,
+        "fail": 4,
+        "minority_share": 0.3333333333333333
+      }
+    },
+    {
+      "threshold_lx": 300.0,
+      "tolerance_pct": 5.0,
+      "minimum_declaration_size": 4,
+      "selected_factors": "view heading; hour; month; blind coverage",
+      "weighted_residual_pct": 1.9097222222222223,
+      "mixed_cells": 7,
+      "worst_cell": "33.3% (8/4; n=12)",
+      "max_cell_residual_pct": 33.33333333333333,
+      "selected_factor_codes": [
+        "view_heading_deg",
+        "hour",
+        "month",
+        "blind_coverage"
+      ],
+      "representative_worst_cell_detail": {
+        "key": [
+          "180",
+          "9.0",
+          "1",
+          "0.0"
+        ],
+        "n": 12,
+        "pass": 8,
+        "fail": 4,
+        "minority_share": 0.3333333333333333
+      }
+    },
+    {
+      "threshold_lx": 500.0,
+      "tolerance_pct": 0.5,
+      "minimum_declaration_size": 6,
+      "selected_factors": "view heading; eye height; hour; cloud fraction; month; blind coverage",
+      "weighted_residual_pct": 0.3472222222222222,
+      "mixed_cells": 4,
+      "worst_cell": "50.0% (1/1; n=2)",
+      "max_cell_residual_pct": 50.0,
+      "selected_factor_codes": [
+        "view_heading_deg",
+        "eye_height_m",
+        "hour",
+        "cloud_cover",
+        "month",
+        "blind_coverage"
+      ],
+      "representative_worst_cell_detail": {
+        "key": [
+          "225",
+          "1.2",
+          "9.0",
+          "0.85",
+          "1",
+          "0.0"
+        ],
+        "n": 2,
+        "pass": 1,
+        "fail": 1,
+        "minority_share": 0.5
+      }
+    },
+    {
+      "threshold_lx": 500.0,
+      "tolerance_pct": 1.0,
+      "minimum_declaration_size": 5,
+      "selected_factors": "view heading; hour; cloud fraction; month; blind coverage",
+      "weighted_residual_pct": 0.8680555555555556,
+      "mixed_cells": 7,
+      "worst_cell": "50.0% (2/2; n=4)",
+      "max_cell_residual_pct": 50.0,
+      "selected_factor_codes": [
+        "view_heading_deg",
+        "hour",
+        "cloud_cover",
+        "month",
+        "blind_coverage"
+      ],
+      "representative_worst_cell_detail": {
+        "key": [
+          "135",
+          "11.0",
+          "0.15",
+          "1",
+          "0.0"
+        ],
+        "n": 4,
+        "pass": 2,
+        "fail": 2,
+        "minority_share": 0.5
+      }
+    },
+    {
+      "threshold_lx": 500.0,
+      "tolerance_pct": 2.0,
+      "minimum_declaration_size": 5,
+      "selected_factors": "view heading; hour; cloud fraction; month; blind coverage",
+      "weighted_residual_pct": 0.8680555555555556,
+      "mixed_cells": 7,
+      "worst_cell": "50.0% (2/2; n=4)",
+      "max_cell_residual_pct": 50.0,
+      "selected_factor_codes": [
+        "view_heading_deg",
+        "hour",
+        "cloud_cover",
+        "month",
+        "blind_coverage"
+      ],
+      "representative_worst_cell_detail": {
+        "key": [
+          "135",
+          "11.0",
+          "0.15",
+          "1",
+          "0.0"
+        ],
+        "n": 4,
+        "pass": 2,
+        "fail": 2,
+        "minority_share": 0.5
+      }
+    },
+    {
+      "threshold_lx": 500.0,
+      "tolerance_pct": 5.0,
+      "minimum_declaration_size": 4,
+      "selected_factors": "view heading; hour; month; blind coverage",
+      "weighted_residual_pct": 4.166666666666667,
+      "mixed_cells": 15,
+      "worst_cell": "33.3% (8/4; n=12)",
+      "max_cell_residual_pct": 33.33333333333333,
+      "selected_factor_codes": [
+        "view_heading_deg",
+        "hour",
+        "month",
+        "blind_coverage"
+      ],
+      "representative_worst_cell_detail": {
+        "key": [
+          "0",
+          "13.0",
+          "1",
+          "0.5"
+        ],
+        "n": 12,
+        "pass": 8,
+        "fail": 4,
+        "minority_share": 0.3333333333333333
+      }
+    }
+  ]
+}

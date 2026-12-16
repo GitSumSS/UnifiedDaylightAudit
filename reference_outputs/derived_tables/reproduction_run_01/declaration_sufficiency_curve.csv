@@ -1,0 +1,9 @@
+﻿declared,n,residual_flip_rate,search,max_cell_residual,mixed_cells,n_cells
+[],0,0.12152777777777779,exhaustive_best_subset,0.12152777777777779,1,1
+"[""action_spectrum""]",1,0.12152777777777773,exhaustive_best_subset,0.12326388888888884,2,2
+"[""view_heading_deg"", ""hour""]",2,0.0954861111111111,exhaustive_best_subset,0.4375,10,24
+"[""view_heading_deg"", ""hour"", ""blind_coverage""]",3,0.07291666666666667,exhaustive_best_subset,0.5,13,48
+"[""view_heading_deg"", ""hour"", ""month"", ""blind_coverage""]",4,0.036458333333333336,exhaustive_best_subset,0.4166666666666667,11,96
+"[""view_heading_deg"", ""hour"", ""cloud_cover"", ""month"", ""blind_coverage""]",5,0.005208333333333333,exhaustive_best_subset,0.5,4,288
+"[""view_heading_deg"", ""eye_height_m"", ""hour"", ""cloud_cover"", ""month"", ""blind_coverage""]",6,0.001736111111111111,exhaustive_best_subset,0.5,2,576
+"[""view_heading_deg"", ""eye_height_m"", ""hour"", ""cloud_cover"", ""month"", ""blind_coverage"", ""action_spectrum""]",7,0.0,exhaustive_best_subset,0.0,0,1152

@@ -1,0 +1,7 @@
+﻿declared,n,residual_flip_rate,search,max_cell_residual,mixed_cells,n_cells
+[],0,0.41666666666666663,exhaustive_best_subset,0.41666666666666663,1,1
+"[""view_case""]",1,0.08333333333333333,exhaustive_best_subset,0.16666666666666666,1,2
+"[""desk_depth_m"", ""view_case""]",2,0.08333333333333333,exhaustive_best_subset,0.3333333333333333,1,4
+"[""orientation_deg"", ""desk_depth_m"", ""view_case""]",3,0.041666666666666664,exhaustive_best_subset,0.33333333333333337,1,8
+"[""orientation_deg"", ""desk_depth_m"", ""view_case"", ""cloud_profile""]",4,0.0,exhaustive_best_subset,0.0,0,24
+"[""orientation_deg"", ""desk_depth_m"", ""view_case"", ""cloud_profile"", ""n_directions""]",5,0.0,exhaustive_best_subset,0.0,0,48
